@@ -178,7 +178,7 @@ def parse(html):
     """-> (aa_models, version_or_None, stats). Raises ValueError when the page can't be trusted."""
     flight = "".join(json.loads(m.group(1)) for m in
                      re.finditer(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)', html))
-    best, pos, opener = None, 0, re.compile(r'\[\{"slug":"')
+    best, pos, opener = None, 0, re.compile(r'\[\{"(?:slug|id)":"')   # AA's rows led with "slug" until Nov 2026, then "id"
     while True:                           # linear: scan each slug-object array once; skip past the model list
         m = opener.search(flight, pos)
         if not m:
@@ -202,11 +202,17 @@ def parse(html):
     by_short = {}
     for m in scored:
         by_short.setdefault(m.get("shortName"), []).append(m)
+        rel = (m.get("release") or {}).get("name") if isinstance(m.get("release"), dict) else None
+        if rel:                           # Nov 2026 table: one row per variant, labelled "<release name> <suffix>"
+            by_short.setdefault(" ".join((rel + " " + (m.get("suffix") or "")).split()), []).append(m)
     checked, bad = 0, []
     for row in t.rows:
-        if len(row) < 4 or not re.match(r"^\d+\*?$", row[3]):
+        # the index sat in column 4 until Nov 2026 (name, creator, context, index); now it is column 2 (name, index, cost)
+        col = 3 if len(row) >= 4 and re.match(r"^\d+\*?$", row[3]) and not re.match(r"^\d+\*?$", row[1]) else \
+              1 if len(row) >= 2 and re.match(r"^\d+\*?$", row[1]) else None
+        if col is None:
             continue
-        shown, est = int(row[3].rstrip("*")), row[3].endswith("*")
+        shown, est = int(row[col].rstrip("*")), row[col].endswith("*")
         cands = by_short.get(row[0], [])
         checked += 1
         if not any(half_up(c["intelligenceIndex"]) == shown and bool(c.get("intelligenceIndexIsEstimated")) == est

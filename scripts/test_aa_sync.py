@@ -80,7 +80,9 @@ out = case("off-scale LLM value corrected by --sync", PAGE, ["--sync"], 0, True,
 def phantom(tmp):
     set_models(tmp, lambda ms: ms.append({"name": "Totally Unlisted Model 9", "lab": "X", "status": "live", "benchmarks": {"AA-Index": 60}}))
 case("unlisted model keeps its value on --sync", PAGE, ["--sync"], 0, False, mutate=phantom)
-out = case("--rebase drops unlisted values", PAGE, ["--rebase", "--dry-run"], 0, False, mutate=phantom)
+# --allow-drops: by Nov 28 2026 AA's trimmed page left 10 real kept-last models, so one phantom more trips the drop guard
+# (tested on its own in 7b). This case is only about the plan naming the drop.
+out = case("--rebase drops unlisted values", PAGE, ["--rebase", "--dry-run", "--allow-drops"], 0, False, mutate=phantom)
 ok = any("Totally Unlisted Model 9" in l and "-> None" in l for l in out.splitlines())
 results.append(ok); print(f"[{'PASS' if ok else 'FAIL'}] --rebase plans to drop the unlisted value")
 # 7b. ...and past the drop guard it refuses. 60 phantoms clear max(5, 10%) for any column under ~540 values (Oct 28 2026:

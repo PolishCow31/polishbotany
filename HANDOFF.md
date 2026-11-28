@@ -3,6 +3,21 @@
 Phone-first, self-updating AI history + trends + forecasts app for Christian & dad.
 Resume command: `/ai`. Local: `localhost:8095`. Full design: [ARCHITECTURE.md](ARCHITECTURE.md).
 
+## State — Nov 28 2026
+
+### ✓ FIXED (Nov 28) — AA sync was dead 11 days; research step is signed out (HIS step)
+- **AA sync skipped every sweep from Nov 17 to Nov 28** (the log alarm reached "112 sweeps in a row"; nobody reads the
+  log). AA rebuilt its leaderboard page: model rows now open with `"id"` not `"slug"` (parse opener takes either), and
+  the table is `name+suffix, index, cost ...` so the index moved from column 4 to column 2 (cross-check handles both and
+  keys rows by `release.name + suffix` too). First real sync: 6 re-scored, 8 added (GPT-6.2 Astra 62, Gemini 4 Neon 62,
+  GPT-6.2 Sol 57), Terminal-Bench 4.0 (AA) 76 valued.
+- **test_aa_sync "--rebase drops unlisted values" now passes `--allow-drops`:** 10 real kept-last models plus the
+  phantom tripped the drop guard. The guard keeps its own case (7b).
+- **`claude -p` signed out since Nov 27 3:01 pm** ("OAuth session expired and could not be refreshed"): no research
+  sweep has written news, models or editorial since. Fix is his: run `claude`, then `/login`. Markets and AA scores
+  keep syncing without it.
+- **Open gap:** both failures were only ever written to scripts/update.log. Nothing in the app shows them.
+
 ## State — Nov 10 2026
 
 ### ✓ DONE (Nov 10, 10 pm) — Terminal-Bench chart fills its gaps from lab-reported scores (v42)
