@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:58:43-05:00",
+  "updated": "2026-11-28T21:00:03-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -16834,6 +16834,57 @@
         {
           "u": "kalshi.com coding model",
           "url": "https://kalshi.com/markets/kxcodingmodel/best-ai-coding-model/kxcodingmodel-26dec",
+          "q": "primary"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "routine": "9PM",
+      "sources": [
+        {
+          "u": "huggingface.co/ai-sage/GigaChat4",
+          "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B-checkpoints",
+          "q": "primary"
+        },
+        {
+          "u": "mlq.ai Sber GigaChat 4",
+          "url": "https://mlq.ai/news/sber-open-sources-gigachat-4-a-708b-model-with-a-1m-token-context/",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com data center labor",
+          "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+          "q": "secondary"
+        },
+        {
+          "u": "news.ycombinator.com GLM-5.5",
+          "url": "https://news.ycombinator.com/item?id=50657724",
+          "q": "secondary"
+        },
+        {
+          "u": "kongchang.com GLM-5.5",
+          "url": "https://kongchang.com/en/articles/z-ai-clarifies-glm-5-5-is-not-delayed-december-launch-plan-unchanged",
+          "q": "blog"
+        },
+        {
+          "u": "polymarket.com/which-company-has-best-ai-model-end-of-2026",
+          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/next-claude-opus-released-byptptpt-20260923144500000",
+          "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/next-grok-model-4pt8-released-by",
+          "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/claude-6-released-byptptpt",
+          "url": "https://polymarket.com/event/claude-6-released-byptptpt",
           "q": "primary"
         }
       ]

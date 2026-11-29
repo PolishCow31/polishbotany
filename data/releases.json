@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:58:43-05:00",
+  "updated": "2026-11-28T21:00:03-05:00",
   "note": "Frontier release radar: expected upcoming models + market-implied odds, adversarially verified against real markets/announcements.",
   "items": [
     {
@@ -7,7 +7,7 @@
       "lab": "Anthropic",
       "expectedWindow": "by Dec 31",
       "expectedDate": "2026-12",
-      "prob": 91,
+      "prob": 90,
       "probAsOf": "2026-11-28",
       "frontier": true,
       "open": false,
@@ -35,7 +35,7 @@
       "lab": "xAI",
       "expectedWindow": "by Dec 31",
       "expectedDate": "2026-12",
-      "prob": 5,
+      "prob": 4,
       "probAsOf": "2026-11-28",
       "frontier": true,
       "open": false,
@@ -49,7 +49,7 @@
       "lab": "xAI",
       "expectedWindow": "by Dec 9",
       "expectedDate": "2026-12",
-      "prob": 59,
+      "prob": 55,
       "probAsOf": "2026-11-28",
       "frontier": false,
       "open": false,
@@ -63,7 +63,7 @@
       "lab": "Google",
       "expectedWindow": "by Dec 31",
       "expectedDate": "2026-12",
-      "prob": 6,
+      "prob": 7,
       "probAsOf": "2026-11-28",
       "frontier": false,
       "open": false,
@@ -91,7 +91,7 @@
       "lab": "Anthropic",
       "expectedWindow": "by Mar 31 2027",
       "expectedDate": "2027-03",
-      "prob": 31,
+      "prob": 35,
       "probAsOf": "2026-11-28",
       "frontier": true,
       "open": false,
@@ -239,6 +239,20 @@
       "late": false,
       "basis": "Microsoft's model card says an optimized Aion Instruct becomes the built-in Windows language model by end of January.",
       "source": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B"
+    },
+    {
+      "model": "GLM-5.5",
+      "lab": "Zhipu",
+      "expectedWindow": "Dec 2026",
+      "expectedDate": "2026-12",
+      "prob": -1,
+      "probAsOf": null,
+      "frontier": false,
+      "open": true,
+      "status": "expected",
+      "late": false,
+      "basis": "Z.ai is reported to say GLM-5.5 remains on track for December, with no exact date.",
+      "source": "https://kongchang.com/en/articles/z-ai-clarifies-glm-5-5-is-not-delayed-december-launch-plan-unchanged"
     }
   ]
 }

@@ -6948,6 +6948,29 @@
         "https://x.com/liquidai/status/2126374995399975380",
         "https://newsforagent.com/news/2026-11-27/liquid-ai-d1-3-ultra-decision-model"
       ]
+    },
+    {
+      "name": "GigaChat 4",
+      "lab": "Sber",
+      "released": "2026-11-26",
+      "params": "708B / 41B active",
+      "context": "1M",
+      "modality": "Text",
+      "open": true,
+      "benchmarks": {
+        "SWE-bench Verified": 80.89,
+        "GPQA Diamond": 82.83,
+        "AIME 2026": 95.0,
+        "HLE": 23.91,
+        "Terminal-Bench 2.0": 71.26
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "Sber's open flagship under the MIT license, with instant and reasoning modes in one model.",
+      "sources": [
+        "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+        "https://mlq.ai/news/sber-open-sources-gigachat-4-a-708b-model-with-a-1m-token-context/"
+      ]
     }
   ]
 }
