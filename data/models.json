@@ -5882,17 +5882,18 @@
       "params": "770B MoE",
       "context": "1M",
       "modality": "text, image in; text out",
-      "open": false,
+      "open": true,
       "benchmarks": {
         "AA-Index": 35,
-        "Terminal-Bench 4.0 (AA)": 37.4
+        "Terminal-Bench 4.0 (AA)": 37.4,
+        "Terminal-Bench 4.0": 44.4
       },
       "milestone": false,
       "status": "live",
-      "notable": "Official Hy4 adds vision and computer use to the preview, cutting its hallucination rate from 12.95% to 7.2%; weights promised soon.",
+      "notable": "Official Hy4 adds vision and computer use to the preview; its weights are now public under Tencent's own license.",
       "sources": [
+        "https://huggingface.co/tencent/Hy4",
         "https://manilatimes.net/2026/11/04/tmt-newswire/pr-newswire/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/2461683",
-        "https://emergent.sh/news/tencent-hy4-launch-770b-vision-model-computer",
         "https://openrouter.ai/tencent/hy4"
       ]
     },
@@ -6929,6 +6930,23 @@
       "sources": [
         "https://prismml.com/news/bonsai-2-5-27b",
         "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+      ]
+    },
+    {
+      "name": "Liquid d1.3-ultra",
+      "lab": "Liquid AI",
+      "released": "2026-11-27",
+      "params": "undisclosed",
+      "context": "64K",
+      "modality": "Text, image, audio; choice out",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Liquid AI's new top decision model adds ranking and can pull numbers and dates from images and audio.",
+      "sources": [
+        "https://x.com/liquidai/status/2126374995399975380",
+        "https://newsforagent.com/news/2026-11-27/liquid-ai-d1-3-ultra-decision-model"
       ]
     }
   ]
