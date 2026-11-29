@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T12:00:04-05:00",
+  "updated": "2026-11-29T15:00:05-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -16578,6 +16578,62 @@
           "u": "polymarket claude-6-released-byptptpt",
           "url": "https://polymarket.com/event/claude-6-released-byptptpt",
           "q": "primary"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "routine": "3PM",
+      "sources": [
+        {
+          "u": "polymarket.com (gamma API)",
+          "url": "https://gamma-api.polymarket.com/events?slug=next-claude-opus-released-byptptpt-20260923144500000",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/grok-4.8",
+          "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/best-ai-model-2026",
+          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/deepseek-pro",
+          "url": "https://polymarket.com/event/next-deepseek-pro-released-byptptpt",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/claude-6",
+          "url": "https://polymarket.com/event/claude-6-released-byptptpt",
+          "q": "primary"
+        },
+        {
+          "u": "thursdai.news/releases",
+          "url": "https://thursdai.news/releases/2026-11",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com/ai",
+          "url": "https://www.cnbc.com/ai-artificial-intelligence/",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html",
+          "q": "secondary"
+        },
+        {
+          "u": "technologyreview.com",
+          "url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com",
+          "url": "https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios",
+          "q": "secondary"
         }
       ]
     }
