@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:00:05-05:00",
+  "updated": "2026-11-29T21:00:03-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -16680,6 +16680,67 @@
           "u": "llm-stats.com/llm-updates",
           "url": "https://llm-stats.com/llm-updates",
           "q": "secondary"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "routine": "9PM",
+      "sources": [
+        {
+          "u": "gamma-api.polymarket.com",
+          "url": "https://gamma-api.polymarket.com/events?slug=next-grok-model-4pt8-released-by",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/next-claude-opus",
+          "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi.com/kxllm1",
+          "url": "https://kalshi.com/markets/kxllm1/yearend-top-llm/kxllm1-26dec31",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi.com/kxcodingmodel",
+          "url": "https://kalshi.com/markets/kxcodingmodel/best-ai-coding-model/kxcodingmodel-26dec",
+          "q": "primary"
+        },
+        {
+          "u": "manifold.markets/AlanTuring",
+          "url": "https://manifold.markets/AlanTuring/will-the-arc-agi-grand-prize-be-cla-svtrhb42tx",
+          "q": "primary"
+        },
+        {
+          "u": "cnbc.com/investingclub",
+          "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com/ai-trade",
+          "url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com/anthropic-ipo",
+          "url": "https://www.axios.com/2026/11/24/anthropic-stock-ipo-banks",
+          "q": "secondary"
+        },
+        {
+          "u": "technologyreview.com/metr",
+          "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+          "q": "secondary"
+        },
+        {
+          "u": "llmgateway.io/timeline",
+          "url": "https://llmgateway.io/timeline",
+          "q": "blog"
+        },
+        {
+          "u": "datalearner.com/grok-4-8",
+          "url": "https://www.datalearner.com/en/ai-models/pretrained-models/grok-4-8",
+          "q": "blog"
         }
       ]
     }
