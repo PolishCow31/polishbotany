@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T00:00:04-05:00",
+  "updated": "2026-11-30T12:00:04-05:00",
   "note": "AI terms & acronyms for the Definitions search. Authored by category and adversarially fact-checked (skeptic pass corrected/flagged defs); the updater can add new terms.",
   "terms": [
     {
@@ -9628,6 +9628,17 @@
       ]
     },
     {
+      "term": "Recall at k",
+      "acronym": "R@k",
+      "category": "Benchmarks & evals",
+      "def": "Retrieval metric counting how often the correct item appears among a system's top k results; recall at 1 requires the single best match to be correct.",
+      "aka": [
+        "Recall@k",
+        "R@1",
+        "top-k recall"
+      ]
+    },
+    {
       "term": "Recurrent depth",
       "acronym": "",
       "category": "Model architecture",
@@ -12804,6 +12815,16 @@
       "aka": [
         "zero-shot CoT",
         "let's think step by step"
+      ]
+    },
+    {
+      "term": "Zero-shot classification",
+      "acronym": "",
+      "category": "Capabilities & agents",
+      "def": "Labeling inputs into categories the model was never explicitly trained on, typically by comparing an input's embedding with embeddings of text descriptions of each label.",
+      "aka": [
+        "zero-shot classifier",
+        "open-vocabulary classification"
       ]
     },
     {
