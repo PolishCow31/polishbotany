@@ -10,7 +10,7 @@ HERE=$(cd "$(dirname "$0")" && pwd)
 SRC=${SRC:-$(dirname "$HERE")}
 SCENARIOS="happy fastdeath watchdog mergefail corrupt_left mergefail_streak rebase_window commitfail partial_merge
            nochange_reset marketfail rotate archiveonly fenced allrej garbage section_freeze aa_hang aa_fail_streak
-           stale_alarm"
+           stale_alarm health_recover"
 SC=${1:?usage: test_update.sh all|<scenario>}
 if [ "$SC" = all ]; then
   fails=0
@@ -80,6 +80,8 @@ case "$SC" in
     printf '#!/bin/bash\necho '"'"'{"editorial":{"pulse":"old pulse"}}'"'"' > data/_delta.json\n' > "$SBX/bin/claude" ;;
   fastdeath)   printf '#!/bin/bash\necho "Failed to authenticate: OAuth session expired"\nexit 3\n' > "$SBX/bin/claude" ;;
   watchdog)    printf '#!/bin/bash\nsleep 5\n' > "$SBX/bin/claude" ;;
+  health_recover)  # sweep 1 signed out, sweep 2 a good delta: health.json must go failing, then back to ok
+    printf '#!/bin/bash\nn=$(cat %s/n 2>/dev/null || echo 0); n=$((n+1)); echo $n > %s/n\nif [ $n -eq 1 ]; then echo "Failed to authenticate: OAuth session expired"; exit 3; fi\ncat > data/_delta.json <<J\n%s\nJ\n' "$SBX" "$SBX" "$GOOD_DELTA" > "$SBX/bin/claude" ;;
 esac
 chmod +x "$SBX/bin/claude"
 printf '#!/bin/bash\necho "osascript $*" >> %s/osascript.calls\n' "$SBX" > "$SBX/bin/osascript"; chmod +x "$SBX/bin/osascript"
@@ -100,7 +102,7 @@ if [ "$SC" = archiveonly ]; then
   mkdir -p data/sources-archive && echo '{"month":"2026-01","sweeps":[]}' > data/sources-archive/2026-01.json; fi
 [ "$SC" = nochange_reset ] && echo 3 > scripts/.dead_streak
 [ "$SC" = commitfail ] && printf '#!/bin/sh\necho "pre-commit hook: refusing"\nexit 1\n' > .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
-RUNS=1; case "$SC" in mergefail_streak|allrej) RUNS=4 ;; section_freeze|aa_fail_streak) RUNS=8 ;; stale_alarm) RUNS=9 ;; esac
+RUNS=1; case "$SC" in mergefail_streak|allrej) RUNS=4 ;; section_freeze|aa_fail_streak) RUNS=8 ;; health_recover) RUNS=2 ;; stale_alarm) RUNS=9 ;; esac
 for i in $(seq 1 $RUNS); do
   PATH="$SBX/bin:/usr/bin:/bin:/usr/sbin:/sbin" /bin/bash scripts/update.sh 2>/dev/null; RC=$?
 done
@@ -122,7 +124,10 @@ case "$SC" in
     grep -Eq "claude -p exited 3 after [0-9]+s" scripts/update.log || fail "no timed exit line"
     grep -q "AUTH EXPIRED" scripts/update.log || fail "auth detector broke"
     grep -q "no delta written" scripts/update.log || fail "no-delta line missing"
-    [ "$(cat scripts/.dead_streak)" = 1 ] || fail "dead streak not incremented" ;;
+    [ "$(cat scripts/.dead_streak)" = 1 ] || fail "dead streak not incremented"
+    /usr/bin/python3 -c "import json,re,sys; h=json.load(open('data/health.json')); r=h['research']; sys.exit(0 if r['ok'] is False and 'sign-in' in r['cause'] and re.search(r'[+-]\d\d:\d\d$',r['since']) and h['aa']=={'ok':True} else 1)" || fail "health.json does not report the sign-out"
+    [ -z "$(git status --porcelain data/)" ] || fail "health.json not committed"
+    grep -q "pushed" scripts/update.log || fail "the failing health was not published" ;;
   watchdog)
     grep -Eq "claude -p KILLED by 25-min watchdog \([0-9]+s\)" scripts/update.log || fail "no watchdog line" ;;
   mergefail)          # merge.py crashed after half-writing news.json; data/ was clean right before the merge -> restored
@@ -156,6 +161,7 @@ case "$SC" in
     [ "$(cat scripts/.dead_streak)" = 1 ] || fail "streak $(cat scripts/.dead_streak), want 1" ;;
   nochange_reset)     # a clean merge with genuinely nothing to publish resets the streak
     grep -q "no data changes" scripts/update.log || fail "expected no data changes"
+    [ -f data/health.json ] && fail "a healthy sweep created health.json"
     [ "$(cat scripts/.dead_streak)" = 0 ] || fail "streak $(cat scripts/.dead_streak), want 0" ;;
   marketfail)
     [ $RC -eq 0 ] || fail "exit $RC"
@@ -196,6 +202,12 @@ case "$SC" in
     grep -q "pushed" scripts/update.log || fail "the sweep didn't publish after the aa kill" ;;
   aa_fail_streak)     # aa_sync failing (exit 1) 8 sweeps running raises its own alarm
     [ "$(cat scripts/.aa_fail_streak 2>/dev/null)" = 8 ] || fail "aa fail streak $(cat scripts/.aa_fail_streak 2>/dev/null), want 8"
-    grep -q "Botany: AA sync failing for a day (page layout changed?)" "$SBX/osascript.calls" 2>/dev/null || fail "no AA failing notification" ;;
+    grep -q "Botany: AA sync failing for a day (page layout changed?)" "$SBX/osascript.calls" 2>/dev/null || fail "no AA failing notification"
+    /usr/bin/python3 -c "import json,sys; h=json.load(open('data/health.json')); sys.exit(0 if h['aa']['ok'] is False and 'could not be read' in h['aa']['cause'] and h['research']=={'ok':True} else 1)" || fail "health.json does not report the AA failure"
+    [ "$(git log --oneline -- data/health.json | wc -l | tr -d ' ')" = 1 ] || fail "health.json rewritten while the failure was unchanged ($(git log --oneline -- data/health.json | wc -l | tr -d ' ') commits, want 1)" ;;
+  health_recover)     # failing after sweep 1, ok again after sweep 2
+    git show HEAD~1:data/health.json 2>/dev/null | grep -q '"ok": false' || fail "sweep 1 did not publish a failing health.json"
+    /usr/bin/python3 -c "import json,sys; sys.exit(0 if json.load(open('data/health.json'))=={'research':{'ok':True},'aa':{'ok':True}} else 1)" || fail "health.json did not clear after the recovery"
+    [ -z "$(git status --porcelain data/)" ] || fail "the cleared health.json was not committed" ;;
 esac
 [ $ok -eq 1 ] && echo "SCENARIO $SC: PASS" && exit 0; echo "SCENARIO $SC: FAIL"; exit 1

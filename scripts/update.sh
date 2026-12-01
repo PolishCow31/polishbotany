@@ -158,6 +158,51 @@ fi
 perl -e 'alarm shift @ARGV; exec @ARGV' 150 python3 scripts/market_sync.py >> "$LOG" 2>&1 \
   || echo "$(ts) market-sync exited non-zero — ignored, the sweep continues" >> "$LOG"
 
+# 2d. Sweep health for the app (data/health.json). Nov 17-28 2026: the AA sync failed 112 sweeps and the research step
+#     sat signed out for a day, and both were only ever written to this log. The app reads this file and says so on
+#     Home. Content is a pure function of the failing STATE (no per-sweep stamp): "since" is the start of the first
+#     failing sweep and is kept while the failure lasts, so the file changes only when a step breaks or recovers and
+#     never forces a commit on a healthy sweep. It is not created while everything is fine (no file = nothing failing).
+#     A merge crash exits above before this runs: the app's own "no update since" line covers that case.
+R_CAUSE=""
+if [ "$MERGED" -ne 1 ] || [ "$PARTIAL" -eq 1 ]; then
+  if [ "$PARTIAL" -eq 1 ]; then R_CAUSE="part of the update was skipped"
+  elif [ "$NOTHING" -eq 1 ]; then R_CAUSE="the research results were all rejected"
+  else case "$FAILCAUSE" in
+    auth*)  R_CAUSE="the Claude sign-in expired" ;;
+    usage*) R_CAUSE="the Claude usage limit was reached" ;;
+    *)      R_CAUSE="the research run wrote nothing" ;;
+  esac; fi
+fi
+A_CAUSE=""
+case "$ARC" in
+  0)   ;;
+  2)   A_CAUSE="AA changed its index version" ;;
+  142) A_CAUSE="AA's page timed out" ;;
+  *)   A_CAUSE="AA's page could not be read" ;;
+esac
+R_CAUSE="$R_CAUSE" A_CAUSE="$A_CAUSE" python3 - >> "$LOG" 2>&1 <<'HEALTH_PY' || echo "$(ts) health file not written — ignored, the sweep continues" >> "$LOG"
+import json, os
+p = "data/health.json"
+try:
+    old = json.load(open(p))
+    if not isinstance(old, dict): old = None
+except Exception:
+    old = None
+def step(key, cause):
+    if not cause: return {"ok": True}
+    prev = (old or {}).get(key)
+    since = prev.get("since") if isinstance(prev, dict) and prev.get("ok") is False and prev.get("since") else os.environ["SWEEP_STARTED"]
+    return {"ok": False, "cause": cause, "since": since}
+new = {"research": step("research", os.environ.get("R_CAUSE", "")), "aa": step("aa", os.environ.get("A_CAUSE", ""))}
+failing = not (new["research"]["ok"] and new["aa"]["ok"])
+if new != old and (failing or os.path.exists(p)):
+    tmp = "%s.%d.tmp" % (p, os.getpid())
+    with open(tmp, "w") as f: f.write(json.dumps(new, indent=2) + "\n")
+    os.replace(tmp, p)
+    print("health: research %s · aa %s" % (new["research"].get("cause", "ok"), new["aa"].get("cause", "ok")))
+HEALTH_PY
+
 # 3. publish only if the dataset actually changed (git add also picks up new data/sources-archive/ months). The
 #    streak resets only on a clean merge that then published, or had genuinely nothing to publish.
 if ! git diff --quiet data/ 2>/dev/null || [ -n "$(git ls-files --others --exclude-standard data/ 2>/dev/null)" ]; then

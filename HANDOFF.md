@@ -3,6 +3,21 @@
 Phone-first, self-updating AI history + trends + forecasts app for Christian & dad.
 Resume command: `/ai`. Local: `localhost:8095`. Full design: [ARCHITECTURE.md](ARCHITECTURE.md).
 
+## State — Dec 1 2026
+
+### ✓ DONE (Dec 1) — the app now says when a sweep step is failing (v43)
+- **`data/health.json`**, written by `update.sh` step 2d: `{"research":{ok,cause,since},"aa":{ok,cause,since}}`. No
+  per-sweep stamp: `since` is the start of the first failing sweep and is kept while the failure lasts, so the file
+  changes only when a step breaks or recovers (a healthy sweep never commits because of it). A merge crash exits before
+  step 2d; the app's 12-hour line covers that.
+- **Home shows a line under "Overview"** (`healthLines(health, meta, now)` in index.html, pure): a failure appears once
+  `since` is older than 3.5 h (one sweep gap, so a single blip never shows); with no research failure on file, a
+  `lastUpdated` older than 12 h prints "Nothing has updated since ...". No line when all is well.
+- **Tests:** test_update.sh gained `health_recover` (21 scenarios) plus health checks in `fastdeath`, `nochange_reset`
+  and `aa_fail_streak`. All five suites exit 0. The line was checked at 375px with fixture inputs only.
+- **Not covered:** market sync failures (it always exits 0 by design) and per-section freezes.
+- The Nov 28 "open gap" below is closed by this.
+
 ## State — Nov 28 2026
 
 ### ✓ FIXED (Nov 28) — AA sync was dead 11 days; research step is signed out (HIS step)
