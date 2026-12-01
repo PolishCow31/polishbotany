@@ -3726,7 +3726,7 @@
         "Terminal-Bench 4.0 (AA)": 33.3
       },
       "milestone": false,
-      "status": "preview",
+      "status": "superseded",
       "notable": "StepFun's 600B flagship with 27B active parameters and a 1M-token context; weights published on Hugging Face Oct 15.",
       "sources": [
         "https://huggingface.co/stepfun-ai/Step-5-Preview",
@@ -7020,6 +7020,26 @@
       "sources": [
         "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
         "https://mistral.ai/news/mistral-multimodal-embed"
+      ]
+    },
+    {
+      "name": "Step 5",
+      "lab": "StepFun",
+      "released": "2026-12-01",
+      "params": "600B / 27B active",
+      "context": "1M",
+      "modality": "Text, image, video in",
+      "open": false,
+      "benchmarks": {
+        "AA-Index": 40
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "StepFun's full Step 5 release targets agentic coding and knowledge work, with per-task API cost down 36% from the preview.",
+      "sources": [
+        "https://cryptobriefing.com/stepfun-launches-step-5-ai-model/",
+        "https://longbridge.com/en/news/307310141",
+        "https://alphasignal.ai/news/stepfun-s-step-5-beats-rivals-on-price-with-36-cheaper-ai-reasoning"
       ]
     }
   ]
