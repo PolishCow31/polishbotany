@@ -7079,6 +7079,25 @@
         "https://deepmind.google/models/gemma/cellgemma/",
         "https://huggingface.co/google/cellgemma-e4b"
       ]
+    },
+    {
+      "name": "Raon-1 Mini Preview",
+      "lab": "Krafton",
+      "released": "2026-10-21",
+      "params": "28.8B/4.3B active",
+      "context": "262K",
+      "modality": "text",
+      "open": true,
+      "benchmarks": {
+        "GPQA Diamond": 84.3
+      },
+      "milestone": false,
+      "status": "preview",
+      "notable": "Krafton's first in-house language model, an Apache-licensed mixture-of-experts aimed at Korean chat and agent work.",
+      "sources": [
+        "https://huggingface.co/KRAFTON/Raon-1-mini-Preview",
+        "https://www.digitaltoday.co.kr/en/view/117657/krafton-unveils-30b-class-llm-raon-1-mini-to-boost-cost-efficiency"
+      ]
     }
   ]
 }
