@@ -5289,7 +5289,7 @@
         "SWE-bench Verified": 74.2
       },
       "milestone": false,
-      "status": "live",
+      "status": "superseded",
       "notable": "A small open coding model built to run fast on a laptop, which Recursive says its automated research system largely designed.",
       "sources": [
         "https://techcrunch.com/2026/10/21/recursive-launches-flint-a-laptop-coding-model-it-says-was-largely-built-by-ai/",
@@ -6493,7 +6493,10 @@
       "context": "1M",
       "modality": "Multimodal in, text out",
       "open": true,
-      "benchmarks": {},
+      "benchmarks": {
+        "AA-Index": 24,
+        "Terminal-Bench 4.0 (AA)": 17.2
+      },
       "milestone": false,
       "status": "live",
       "notable": "Cheaper, faster sibling of Hy4 for office work and computer use; weights posted on Hugging Face Nov 19 under Tencent's own license.",
@@ -7180,6 +7183,25 @@
       "notable": "Speech-to-text series with a batch Pro model and a streaming model for voice agents, replacing Transcribe 1 on Dec 31.",
       "sources": [
         "https://docs.fish.audio/developer-guide/getting-started/changelog.md"
+      ]
+    },
+    {
+      "name": "Flint 1.1",
+      "lab": "Recursive",
+      "released": "2026-12-02",
+      "params": "40B, 2.5B active",
+      "context": "262K",
+      "modality": "text, code",
+      "open": true,
+      "benchmarks": {
+        "SWE-bench Verified": 76.6
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "An update to Recursive's small open coding model that cuts tool-call errors across agent harnesses and holds accuracy at 4-bit.",
+      "sources": [
+        "https://huggingface.co/RecursiveSI/flint-v1.1",
+        "https://pricepertoken.com/news/model-releases"
       ]
     }
   ]
