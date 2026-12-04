@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:00:01-05:00",
+  "updated": "2026-12-04T12:00:00-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -16770,6 +16770,87 @@
         {
           "u": "pricepertoken.com",
           "url": "https://pricepertoken.com/news/model-releases",
+          "q": "blog"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "routine": "12PM",
+      "sources": [
+        {
+          "u": "polymarket.com (Grok 4.8)",
+          "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com (Claude Opus)",
+          "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com (Claude 6)",
+          "url": "https://polymarket.com/event/claude-6-released-byptptpt",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com (best model 2026)",
+          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com (best agent)",
+          "url": "https://polymarket.com/event/which-company-has-the-best-ai-agent-end-of-december-2026",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com (Grok 5)",
+          "url": "https://polymarket.com/event/grok-5-released-byptptpt-20260710195520919",
+          "q": "primary"
+        },
+        {
+          "u": "pricepertoken.com/news",
+          "url": "https://pricepertoken.com/news/model-releases",
+          "q": "secondary"
+        },
+        {
+          "u": "docs.x.ai/release-notes",
+          "url": "https://docs.x.ai/release-notes",
+          "q": "primary"
+        },
+        {
+          "u": "docs.bfl.ai/release-notes",
+          "url": "https://docs.bfl.ai/release-notes.md",
+          "q": "primary"
+        },
+        {
+          "u": "cnbc.com (stock movers)",
+          "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com (OpenAI revenue)",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+          "q": "secondary"
+        },
+        {
+          "u": "nature.com (public opinion)",
+          "url": "https://www.nature.com/articles/s41586-026-11396-5",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com (encryption warning)",
+          "url": "https://axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com (regulation plea)",
+          "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+          "q": "secondary"
+        },
+        {
+          "u": "marktechpost.com (Crashtral)",
+          "url": "https://marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model",
           "q": "blog"
         }
       ]
