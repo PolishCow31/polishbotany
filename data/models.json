@@ -7237,6 +7237,89 @@
         "https://allenai.org/blog/molmo3",
         "https://huggingface.co/allenai"
       ]
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "lab": "Alibaba (Qwen)",
+      "released": "2026-12-04",
+      "params": "35B (3B active)",
+      "context": "1M",
+      "modality": "Text, image, video in",
+      "open": true,
+      "benchmarks": {
+        "AA-Index": 25
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "Alibaba's first open-weight Qwen 4 model, a small mixture-of-experts with vision and a 1M-token native context.",
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ]
+    },
+    {
+      "name": "MedGemma 2",
+      "lab": "Google DeepMind",
+      "released": "2026-12-03",
+      "params": "26B MoE (4B active)",
+      "context": "—",
+      "modality": "Medical text and imaging",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Google's open health model rebuilt on Gemma 4, in a 26B mixture-of-experts and an on-device E4B size.",
+      "sources": [
+        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      ]
+    },
+    {
+      "name": "SOV-Omni-1-Mini",
+      "lab": "Salesforce",
+      "released": "2026-12-03",
+      "params": "31.4B",
+      "context": "—",
+      "modality": "Speech in, text out",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Open voice-agent model pairing a speech encoder with Gemma 4 31B; tops open models on Artificial Analysis's voice-agent test.",
+      "sources": [
+        "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+        "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions"
+      ]
+    },
+    {
+      "name": "Mistral Crash Dynamics",
+      "lab": "Mistral AI",
+      "released": "2026-12-03",
+      "params": "1.5B",
+      "context": "—",
+      "modality": "Physics simulation",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "preview",
+      "notable": "Mistral's physics model, nicknamed Crashtral, predicts frontal-crash vehicle deformation; open weights are promised for January 2027.",
+      "sources": [
+        "https://mistral.ai/news/mistral-crash-dynamics/"
+      ]
+    },
+    {
+      "name": "Prelude 9B",
+      "lab": "OpenEuroLLM",
+      "released": "2026-12-02",
+      "params": "9B",
+      "context": "256K",
+      "modality": "Text",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "EU-funded open base model trained on about 10 trillion tokens across 35 languages; an instruction-tuned version is coming.",
+      "sources": [
+        "https://openeurollm.eu/blog/prelude-announcement"
+      ]
     }
   ]
 }
