@@ -3,9 +3,10 @@
 # AI proposes (claude -p -> data/_delta.json); merge.py applies; aa_sync.py + market_sync.py re-check AA scores and
 # market odds against their sources' own data; git publishes.
 set -uo pipefail
-cd /Users/christian/Sites/AI || exit 1
+# Runs from wherever this copy lives (the MacBook or the mini), so no home folder is written here.
+cd "$(cd "$(dirname "$0")/.." && pwd)" || exit 1
 
-CLAUDE=/Users/christian/.npm-global/bin/claude
+CLAUDE=$HOME/.npm-global/bin/claude; [ -x "$CLAUDE" ] || CLAUDE=$HOME/.local/bin/claude
 MODEL=claude-opus-5-5   # pinned Sep 23 2026: with no --model this inherited the interactive Fable default and died on its weekly cap
 LOG=scripts/update.log
 ts() { date "+%Y-%m-%d %H:%M:%S"; }
@@ -54,7 +55,7 @@ rm -f data/_delta.json
 RUNOUT=$(mktemp -t ai-tracker-run)
 T0=$(date +%s)
 perl -e 'alarm shift @ARGV; exec @ARGV' 1500 \
-  "$CLAUDE" -p --model "$MODEL" --dangerously-skip-permissions "$(cat scripts/research-prompt.md)" > "$RUNOUT" 2>&1
+  "$CLAUDE" -p --model "$MODEL" --dangerously-skip-permissions "$(sed "s#/Users/[a-z]*/Sites/AI#$PWD#g" scripts/research-prompt.md)" > "$RUNOUT" 2>&1
 RC=$?
 DUR=$(( $(date +%s) - T0 ))
 # 142 = 128 + SIGALRM: the perl watchdog fired. Timing both cases tells a hang (1500s) from a fast death (~3s).

@@ -85,7 +85,7 @@ case "$SC" in
 esac
 chmod +x "$SBX/bin/claude"
 printf '#!/bin/bash\necho "osascript $*" >> %s/osascript.calls\n' "$SBX" > "$SBX/bin/osascript"; chmod +x "$SBX/bin/osascript"
-sed -e "s#cd /Users/christian/Sites/AI#cd $SBX/AI#" -e "s#^CLAUDE=.*#CLAUDE=$SBX/bin/claude#" \
+sed -e 's#^cd "\$(cd "\$(dirname "\$0")/.." \&\& pwd)"#cd '"$SBX/AI"'#' -e "s#^CLAUDE=.*#CLAUDE=$SBX/bin/claude#" \
     -e "s#python3 scripts/aa_sync.py --sync#python3 scripts/aa_sync_stub.py --sync#" "$SRC/scripts/update.sh" > scripts/update.sh
 # The sandbox is only as safe as this rewrite: if update.sh's cd/CLAUDE lines ever change shape, the sed misses and the
 # "sandboxed" copy would commit and push in the REAL repo. Refuse to run unless every rewrite provably landed.
