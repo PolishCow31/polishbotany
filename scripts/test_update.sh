@@ -96,6 +96,7 @@ grep -q "/Users/christian/Sites/AI" scripts/update.sh && { echo "harness: the re
 [ "$SC" = watchdog ] && sed -i '' "s/alarm shift @ARGV; exec @ARGV' 1500/alarm shift @ARGV; exec @ARGV' 1/" scripts/update.sh
 [ "$SC" = aa_hang ] && sed -i '' "s/exec @ARGV' 180 python3 scripts\/aa_sync_stub.py/exec @ARGV' 1 python3 scripts\/aa_sync_stub.py/" scripts/update.sh
 chmod +x scripts/update.sh
+grep -q "osascript" scripts/update.sh && { echo "harness: update.sh raises a notification again (removed Dec 5 2026: nobody sees them on the mini)"; exit 1; }
 git add -A && git commit -q -m init && git push -q -u origin HEAD 2>/dev/null
 [ "$SC" = rotate ] && head -c 2200000 /dev/zero | tr '\0' 'x' > scripts/update.log
 if [ "$SC" = archiveonly ]; then
@@ -144,8 +145,7 @@ case "$SC" in
     [ "$(cat scripts/.dead_streak)" = 1 ] || fail "streak $(cat scripts/.dead_streak), want 1" ;;
   mergefail_streak)   # a merge that fails every sweep must reach the alarm (old: streak reset because a delta existed)
     [ "$(cat scripts/.dead_streak)" = 4 ] || fail "streak is $(cat scripts/.dead_streak), want 4 after 4 failed merges"
-    grep -q "DEAD STREAK: 4 consecutive sweeps" scripts/update.log || fail "no DEAD STREAK line"
-    grep -q "Botany updater: DEAD STREAK" "$SBX/osascript.calls" 2>/dev/null || fail "no DEAD STREAK notification" ;;
+    grep -q "DEAD STREAK: 4 consecutive sweeps" scripts/update.log || fail "no DEAD STREAK line" ;;
   rebase_window)      # the restore must not wipe hand edits made during the claude window
     [ $RC -eq 1 ] || fail "exit $RC (want 1)"
     grep -q '"aaScale": "v9.9"' data/meta.json || fail "the manual meta.json edit was wiped by the restore"
@@ -179,7 +179,7 @@ case "$SC" in
   allrej)             # every item rejected 4 sweeps running = the DEAD STREAK alarm (it used to reset: exit 0)
     grep -q "merge: nothing accepted" scripts/update.log || fail "no 'nothing accepted' line"
     [ "$(cat scripts/.dead_streak)" = 4 ] || fail "streak $(cat scripts/.dead_streak), want 4"
-    grep -q "Botany updater: DEAD STREAK" "$SBX/osascript.calls" 2>/dev/null || fail "no DEAD STREAK notification" ;;
+    grep -q "DEAD STREAK: 4 consecutive sweeps" scripts/update.log || fail "no DEAD STREAK line" ;;
   garbage)            # an unusable delta: exit-4 path, the streak goes up, the sweep still finishes
     [ $RC -eq 0 ] || fail "exit $RC"
     grep -q "merge: unusable delta" scripts/update.log || fail "no 'unusable delta' line"
@@ -187,12 +187,9 @@ case "$SC" in
     [ "$(cat scripts/.dead_streak)" = 1 ] || fail "streak $(cat scripts/.dead_streak), want 1" ;;
   section_freeze)     # news offered and rejected 8 sweeps running while the pulse lands: its own notification
     grep -q "SECTION FREEZE: news rejected 8 sweeps running" scripts/update.log || fail "no SECTION FREEZE line"
-    grep -q "Botany updater: news rejected 8 sweeps running" "$SBX/osascript.calls" 2>/dev/null || fail "no section notification"
     [ "$(cat scripts/.dead_streak)" = 0 ] || fail "streak $(cat scripts/.dead_streak), want 0 (the pulse landed)" ;;
   stale_alarm)        # the 9th sweep's merge returned early (unusable delta): the 8th sweep's alarm must not re-fire
     grep -q "merge: unusable delta" scripts/update.log || fail "the 9th sweep didn't hit the unusable-delta path"
-    [ "$(grep -c "Botany updater: news rejected 8 sweeps running" "$SBX/osascript.calls" 2>/dev/null)" = 1 ] \
-      || fail "news freeze notified $(grep -c "news rejected" "$SBX/osascript.calls" 2>/dev/null) times, want 1"
     [ "$(grep -c "SECTION FREEZE: news rejected 8 sweeps running" scripts/update.log)" = 1 ] \
       || fail "update.sh logged the news freeze more than once" ;;
   aa_hang)            # a hung aa_sync is killed by its watchdog; the sweep still publishes
@@ -202,7 +199,7 @@ case "$SC" in
     grep -q "pushed" scripts/update.log || fail "the sweep didn't publish after the aa kill" ;;
   aa_fail_streak)     # aa_sync failing (exit 1) 8 sweeps running raises its own alarm
     [ "$(cat scripts/.aa_fail_streak 2>/dev/null)" = 8 ] || fail "aa fail streak $(cat scripts/.aa_fail_streak 2>/dev/null), want 8"
-    grep -q "Botany: AA sync failing for a day (page layout changed?)" "$SBX/osascript.calls" 2>/dev/null || fail "no AA failing notification"
+    grep -q "AA SYNC FAILING: 8 sweeps in a row" scripts/update.log || fail "no AA SYNC FAILING line"
     /usr/bin/python3 -c "import json,sys; h=json.load(open('data/health.json')); sys.exit(0 if h['aa']['ok'] is False and 'could not be read' in h['aa']['cause'] and h['research']=={'ok':True} else 1)" || fail "health.json does not report the AA failure"
     [ "$(git log --oneline -- data/health.json | wc -l | tr -d ' ')" = 1 ] || fail "health.json rewritten while the failure was unchanged ($(git log --oneline -- data/health.json | wc -l | tr -d ' ') commits, want 1)" ;;
   health_recover)     # failing after sweep 1, ok again after sweep 2

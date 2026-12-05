@@ -37,7 +37,6 @@ bump_streak() {   # $1 = cause, as the log/notification should name it
       *)                  FIX="run claude, then /login" ;;
     esac
     echo "$(ts) DEAD STREAK: $STREAK consecutive sweeps without a successful update — cause: $1. Check scripts/update.log; likely fix: $FIX" >> "$LOG"
-    osascript -e "display notification \"$STREAK sweeps without an update — $1. Fix: $FIX\" with title \"Botany updater: DEAD STREAK\" sound name \"Basso\"" 2>/dev/null || true
   fi
 }
 reset_streak() { echo 0 > "$STREAKF"; }
@@ -73,7 +72,6 @@ cat "$RUNOUT" >> "$LOG"
 # /login); the no-delta guard keeps news prose from false-positiving (a real run writes a delta).
 if [ ! -f data/_delta.json ] && grep -qiE "authenticat|not logged in|/login|oauth" "$RUNOUT"; then
   echo "$(ts) AUTH EXPIRED — claude -p signed out; EVERY claude-p daemon is down. Fix: claude → /login" >> "$LOG"
-  osascript -e 'display notification "claude -p signed out — Botany, Plate + all claude-p daemons are DOWN. Fix: run claude, then /login" with title "Botany updater: AUTH EXPIRED" sound name "Basso"' 2>/dev/null || true
 fi
 # LIMIT DETECTOR, layer 1b — a usage cap is NOT an auth death, and the fix is different. Sep 21-22
 # 2026: the Fable weekly cap was hit; claude -p died in ~3s with "You've reached your Fable 5 limit"
@@ -119,7 +117,6 @@ if [ -f data/_delta.json ]; then
     while read -r SEC N; do
       [ -n "$SEC" ] || continue
       echo "$(ts) SECTION FREEZE: $SEC rejected $N sweeps running" >> "$LOG"
-      osascript -e "display notification \"$SEC: every item rejected for $N sweeps. See scripts/update.log\" with title \"Botany updater: $SEC rejected $N sweeps running\" sound name \"Basso\"" 2>/dev/null || true
     done < scripts/.section_alarm
   fi
 else
@@ -139,7 +136,6 @@ AAF=scripts/.aa_fail_streak
 if [ "$ARC" -eq 2 ]; then
   if [ "$(cat scripts/.aa_rescale_alarm 2>/dev/null)" != "$(date +%F)" ]; then
     date +%F > scripts/.aa_rescale_alarm
-    osascript -e 'display notification "AA numbers are frozen until you act." with title "Botany: AA sync refused — the one-line fix is in scripts/update.log" sound name "Basso"' 2>/dev/null || true
   fi
 elif [ "$ARC" -eq 0 ]; then
   echo 0 > "$AAF"
@@ -148,7 +144,6 @@ else
   AAN=$(( $(cat "$AAF" 2>/dev/null || echo 0) + 1 )); echo "$AAN" > "$AAF"
   if [ $(( AAN % 8 )) -eq 0 ]; then
     echo "$(ts) AA SYNC FAILING: $AAN sweeps in a row (last exit $ARC)" >> "$LOG"
-    osascript -e "display notification \"$AAN sweeps in a row without an AA-Index sync (last exit $ARC). See scripts/update.log\" with title \"Botany: AA sync failing for a day (page layout changed?)\" sound name \"Basso\"" 2>/dev/null || true
   fi
 fi
 
