@@ -6219,7 +6219,9 @@
       "context": "1M",
       "modality": "Text, image, video in",
       "open": false,
-      "benchmarks": {},
+      "benchmarks": {
+        "AA-Index": 33
+      },
       "milestone": false,
       "status": "live",
       "notable": "Ant Group's Ling flash line goes natively multimodal, reading images and video alongside text for long-horizon agent work.",
@@ -7325,6 +7327,40 @@
       "notable": "EU-funded open base model trained on about 10 trillion tokens across 35 languages; an instruction-tuned version is coming.",
       "sources": [
         "https://openeurollm.eu/blog/prelude-announcement"
+      ]
+    },
+    {
+      "name": "MolmoWeb 2",
+      "lab": "Allen Institute for AI",
+      "released": "2026-12-02",
+      "params": "4B / 9B / 27B",
+      "context": "—",
+      "modality": "Vision-language web agent",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Fully open family of screenshot-driven web agents, released with weights, training data, code and an evaluation harness.",
+      "sources": [
+        "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+        "https://letsdatascience.com/news/ai2-releases-molmoweb-2-open-visual-web-agents-dc77eada"
+      ]
+    },
+    {
+      "name": "Granite Docling V2",
+      "lab": "IBM",
+      "released": "2026-11-30",
+      "params": "500M / 2B",
+      "context": "—",
+      "modality": "Document image to markup",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Small open models that turn a page image into structured markup with tables, formulas and reading order in one pass.",
+      "sources": [
+        "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/",
+        "https://ai-tldr.dev/releases/ibm-granite-docling-v2/"
       ]
     }
   ]
