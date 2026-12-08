@@ -7378,6 +7378,40 @@
         "https://aiweekly.co/alerts/black-forest-labs-posts-flung-8b-a-language-flow-model",
         "https://alphasignal.ai/model/black-forest-labs-flung-8b-generates-6-5-tokens-per-pass-without-autoregressive"
       ]
+    },
+    {
+      "name": "Cohere Transcribe 2",
+      "lab": "Cohere",
+      "released": "2026-12-07",
+      "params": "2B",
+      "context": "—",
+      "modality": "Audio to text",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Open-weight speech recognition for 14 languages, adding word-level timestamps, language detection and a verbatim or clean output switch.",
+      "sources": [
+        "https://cohere.com/blog/transcribe-2",
+        "https://docs.cohere.com/docs/transcribe"
+      ]
+    },
+    {
+      "name": "Cohere Transcribe 2 Nano",
+      "lab": "Cohere",
+      "released": "2026-12-07",
+      "params": "450M",
+      "context": "—",
+      "modality": "Audio to text",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "A quarter-size Transcribe for phones, laptops and edge devices that Cohere says matches its March speech model's accuracy.",
+      "sources": [
+        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+        "https://cohere.com/blog/transcribe-2"
+      ]
     }
   ]
 }
