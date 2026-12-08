@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:00:02-05:00",
+  "updated": "2026-12-08T18:00:03-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -17260,6 +17260,77 @@
         {
           "u": "llm-stats.com",
           "url": "https://llm-stats.com/llm-updates",
+          "q": "blog"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "routine": "6PM",
+      "sources": [
+        {
+          "u": "polymarket.com (Gamma API)",
+          "url": "https://gamma-api.polymarket.com/events?slug=next-claude-opus-released-byptptpt-20260923144500000",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/next-grok-4.8",
+          "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi.com/kxllm1",
+          "url": "https://kalshi.com/markets/kxllm1/yearend-top-llm/kxllm1-26dec31",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi.com/kxagico",
+          "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
+          "q": "primary"
+        },
+        {
+          "u": "manifold.markets/agi-2028",
+          "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
+          "q": "primary"
+        },
+        {
+          "u": "testingcatalog.com/grok-4-8",
+          "url": "https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com/microsoft-ai-safety",
+          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com/anthropic-cryptography",
+          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com/nsa-ai-labs",
+          "url": "https://axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com/nsa-cryptography",
+          "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com/crypto-rout",
+          "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
+          "q": "secondary"
+        },
+        {
+          "u": "llmgateway.io/timeline",
+          "url": "https://llmgateway.io/timeline",
+          "q": "blog"
+        },
+        {
+          "u": "opper.ai/model-releases",
+          "url": "https://opper.ai/model-releases",
           "q": "blog"
         }
       ]
