@@ -6105,7 +6105,7 @@
         "Terminal-Bench 4.0 (AA)": 40.9
       },
       "milestone": false,
-      "status": "live",
+      "status": "superseded",
       "notable": "Meta's smallest, cheapest Muse model, built for high-volume agent work like tool calls, routing and document extraction.",
       "sources": [
         "https://research.meta.ai/blog/muse-ember"
@@ -7411,6 +7411,24 @@
       "sources": [
         "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
         "https://cohere.com/blog/transcribe-2"
+      ]
+    },
+    {
+      "name": "Meta Muse Ember 1.1",
+      "lab": "Meta (Superintelligence Labs)",
+      "released": "2026-12-08",
+      "params": "undisclosed",
+      "context": "1M",
+      "modality": "multimodal in, text out",
+      "open": false,
+      "benchmarks": {
+        "AA-Index": 41
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "Meta's smallest Muse model gets an update with better agent and coding scores, at a price 30% below Ember 1.0.",
+      "sources": [
+        "https://research.meta.ai/blog/muse-ember-1-1"
       ]
     }
   ]
