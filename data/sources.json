@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:00:03-05:00",
+  "updated": "2026-12-09T18:00:03-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -17311,6 +17311,77 @@
           "u": "multichats.ai/opus-5-6",
           "url": "https://www.multichats.ai/blog/is-claude-opus-5-6-delayed-anthropic-pretraining-pause",
           "q": "blog"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "routine": "6PM",
+      "sources": [
+        {
+          "u": "polymarket.com (gamma API)",
+          "url": "https://gamma-api.polymarket.com/events?slug=next-grok-model-4pt8-released-by",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi.com (trade API)",
+          "url": "https://api.elections.kalshi.com/trade-api/v2/markets?event_ticker=KXLLM1-26DEC31",
+          "q": "primary"
+        },
+        {
+          "u": "manifold.markets (API)",
+          "url": "https://api.manifold.markets/v0/slug/will-we-get-agi-before-2028-ff560f9e9346",
+          "q": "primary"
+        },
+        {
+          "u": "thenextweb.com",
+          "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+          "q": "secondary"
+        },
+        {
+          "u": "alphasignal.ai",
+          "url": "https://alphasignal.ai/news/alibaba-s-happywan-hits-runway-generating-45-second-videos-in-one-pass",
+          "q": "secondary"
+        },
+        {
+          "u": "theneuron.ai digest",
+          "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026",
+          "q": "blog"
+        },
+        {
+          "u": "testingcatalog.com",
+          "url": "https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date",
+          "q": "blog"
+        },
+        {
+          "u": "axios.com",
+          "url": "https://axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com",
+          "url": "https://www.axios.com/2026/12/09/axios-live-sen-elissa-slotkin-pushes-for-immediate-congressional-action-on-ai-safety",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com",
+          "url": "https://axios.com/2026/12/08/neuralese-ai-agents-language-msft",
+          "q": "secondary"
+        },
+        {
+          "u": "technologyreview.com",
+          "url": "https://technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+          "q": "secondary"
         }
       ]
     }
