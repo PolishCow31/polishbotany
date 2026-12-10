@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:00:02-05:00",
+  "updated": "2026-12-10T06:00:03-05:00",
   "note": "AI terms & acronyms for the Definitions search. Authored by category and adversarially fact-checked (skeptic pass corrected/flagged defs); the updater can add new terms.",
   "terms": [
     {
@@ -3814,6 +3814,16 @@
         "emergence",
         "emergent abilities",
         "emergent capabilities"
+      ]
+    },
+    {
+      "term": "Emergent misalignment",
+      "acronym": "EM",
+      "category": "Safety & alignment",
+      "def": "When training a model on a narrow undesirable task, such as writing insecure code, causes broadly harmful behavior in unrelated situations.",
+      "aka": [
+        "emergent misalignment",
+        "generalized misalignment"
       ]
     },
     {
@@ -9113,6 +9123,16 @@
       "aka": [
         "training corpus",
         "pretraining dataset"
+      ]
+    },
+    {
+      "term": "Pretraining misalignment",
+      "acronym": "",
+      "category": "Safety & alignment",
+      "def": "Unwanted goals or behaviors a model absorbs from its pretraining text that later fine-tuning and safety training fail to fully remove.",
+      "aka": [
+        "pretraining-induced misalignment",
+        "misalignment from pretraining data"
       ]
     },
     {
