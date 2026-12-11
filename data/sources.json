@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T09:00:00-05:00",
+  "updated": "2026-12-11T12:00:04-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -17606,6 +17606,77 @@
         {
           "u": "aimodelradar.app",
           "url": "https://aimodelradar.app/",
+          "q": "secondary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "routine": "12PM",
+      "sources": [
+        {
+          "u": "polymarket.com (gamma API)",
+          "url": "https://gamma-api.polymarket.com/events?slug=next-claude-opus-released-byptptpt-20260923144500000",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/event/next-grok-model-4pt8-released-by",
+          "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi.com/markets/kxllm1",
+          "url": "https://kalshi.com/markets/kxllm1/yearend-top-llm/kxllm1-26dec31",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi.com/markets/kxagico",
+          "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
+          "q": "primary"
+        },
+        {
+          "u": "manifold.markets/RemNi",
+          "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
+          "q": "primary"
+        },
+        {
+          "u": "huggingface.co/facebook/universal-brain-tiny",
+          "url": "https://huggingface.co/facebook/universal-brain-tiny",
+          "q": "primary"
+        },
+        {
+          "u": "docs.x.ai/release-notes",
+          "url": "https://docs.x.ai/release-notes",
+          "q": "primary"
+        },
+        {
+          "u": "alphasignal.ai",
+          "url": "https://alphasignal.ai/model/meta-s-universal-brain-reads-five-brain-signal-types-with-one-open-model",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com",
+          "url": "https://www.axios.com/2026/12/11/ai-buildout-stocks-ciena",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html",
+          "q": "secondary"
+        },
+        {
+          "u": "testingcatalog.com",
+          "url": "https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date",
+          "q": "blog"
+        },
+        {
+          "u": "ai-tldr.dev",
+          "url": "https://ai-tldr.dev/",
+          "q": "secondary"
+        },
+        {
+          "u": "beevr.ai",
+          "url": "https://beevr.ai/blog/ai-model-releases-december-2026",
           "q": "secondary"
         }
       ]
