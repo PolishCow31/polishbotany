@@ -7547,6 +7547,41 @@
       "sources": [
         "https://respan.ai/blog/introducing-span-3"
       ]
+    },
+    {
+      "name": "Gemini Transcribe 1",
+      "lab": "Google DeepMind",
+      "released": "2026-12-10",
+      "params": "undisclosed",
+      "context": "—",
+      "modality": "Audio to text",
+      "open": false,
+      "benchmarks": {
+        "Word Error Rate - non-streaming": 2.2
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "Google's batch speech-to-text model handles recordings up to eight hours in 93 languages, with timestamps and speaker separation.",
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "https://pricepertoken.com/news/model-releases"
+      ]
+    },
+    {
+      "name": "Gemini Transcribe Live 1",
+      "lab": "Google DeepMind",
+      "released": "2026-12-10",
+      "params": "undisclosed",
+      "context": "—",
+      "modality": "Streaming audio to text",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Google's streaming transcription model supports 88 languages and succeeds Gemini 3.5 Transcribe Live for real-time captions.",
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ]
     }
   ]
 }
