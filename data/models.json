@@ -7630,7 +7630,9 @@
       "benchmarks": {
         "Terminal-Bench 4.1": 67.3,
         "Terminal-Bench-Science 0.1": 78.9,
-        "AA-Index": 64
+        "AA-Index": 64,
+        "FrontierCode 2.0": 48.4,
+        "Vals Index 2.3": 71.7
       },
       "milestone": false,
       "status": "live",
@@ -7655,6 +7657,151 @@
       "sources": [
         "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
         "https://grafana.com/press/2026/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+      ]
+    },
+    {
+      "name": "Clef 2",
+      "lab": "Cloudflare",
+      "released": "2026-12-11",
+      "params": "—",
+      "context": "—",
+      "modality": "Text, JSON, images in",
+      "open": true,
+      "benchmarks": {
+        "Banking77 (macro-F1)": 96.0,
+        "MMLU-Pro": 91.0,
+        "MuSR": 94.9
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "Cloudflare's second decision model returns a probability for each allowed answer, accepts up to 32 images per request, and answers in about 100 milliseconds.",
+      "sources": [
+        "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+        "https://huggingface.co/Cloudflare/clef-2"
+      ]
+    },
+    {
+      "name": "Kanana-2-o-1.3B",
+      "lab": "Kakao",
+      "released": "2026-12-11",
+      "params": "1.5B",
+      "context": "—",
+      "modality": "text/image/audio in; text out",
+      "open": true,
+      "benchmarks": {
+        "MMLU": 57.8,
+        "IFEval": 75.6,
+        "MMMU": 45.1
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "Compact Korean and English assistant that reads images, transcribes conversations with up to seven speakers, and translates speech as it streams.",
+      "sources": [
+        "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
+      ]
+    },
+    {
+      "name": "ZAYA1.5-8B-Diffusion",
+      "lab": "Zyphra",
+      "released": "2026-12-10",
+      "params": "8.8B / 1.3B active",
+      "context": "—",
+      "modality": "text",
+      "open": true,
+      "benchmarks": {
+        "SWE-bench Verified": 61.1,
+        "Terminal-Bench 2.1": 27.7,
+        "IFBench": 68.5
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "Apache-licensed model that drafts text in blocks rather than word by word, running about twice as fast as the same weights decoding normally.",
+      "sources": [
+        "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+      ]
+    },
+    {
+      "name": "TranscribePsy2",
+      "lab": "Tether (QVAC)",
+      "released": "2026-12-10",
+      "params": "627M",
+      "context": "—",
+      "modality": "Audio to text",
+      "open": true,
+      "benchmarks": {
+        "Open ASR English WER (lower is better)": 5.46
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "Open speech-recognition model for 25 European languages that runs on phones and laptops; a 254M version covers eight languages.",
+      "sources": [
+        "https://huggingface.co/blog/qvac/transcribepsy2",
+        "https://huggingface.co/qvac/TranscribePsy2-0.6B"
+      ]
+    },
+    {
+      "name": "Gavel-1 Flash",
+      "lab": "Grafana Labs",
+      "released": "2026-12-10",
+      "params": "—",
+      "context": "—",
+      "modality": "text",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Open-weight judge that reads an AI agent's conversation and estimates whether it failed, partly succeeded or finished the job.",
+      "sources": [
+        "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+      ]
+    },
+    {
+      "name": "Midjourney V9",
+      "lab": "Midjourney",
+      "released": "2026-12-09",
+      "params": "undisclosed",
+      "context": "—",
+      "modality": "text + image to image",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Midjourney's new default image model adds live previews while typing, a 4K upscaler, a thinking mode and much longer prompts.",
+      "sources": [
+        "https://fourweekmba.com/ai-midjourney-ships-v9-halving-its-model-cycle-to-183-days/",
+        "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"
+      ]
+    },
+    {
+      "name": "Ideogram 4.6 Dev",
+      "lab": "Ideogram",
+      "released": "2026-12-09",
+      "params": "9.3B",
+      "context": "—",
+      "modality": "text + image to image",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Downloadable image generator and editor built to change one thing at a time; free for businesses under $1 million in annual revenue.",
+      "sources": [
+        "https://ideogram.ai/models/4.6-dev/"
+      ]
+    },
+    {
+      "name": "SkyAudio-V1",
+      "lab": "Skywork AI",
+      "released": "2026-12-09",
+      "params": "undisclosed",
+      "context": "—",
+      "modality": "audio/text in; audio out",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "One model that understands, generates and edits speech, music and sound effects, offered through a hosted API.",
+      "sources": [
+        "https://github.com/SkyworkAI/SkyAudio-V1"
       ]
     }
   ]

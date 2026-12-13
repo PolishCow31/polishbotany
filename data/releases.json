@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-12T18:00:04-05:00",
+  "updated": "2026-12-12T21:00:04-05:00",
   "note": "Frontier release radar: expected upcoming models + market-implied odds, adversarially verified against real markets/announcements.",
   "items": [
     {
       "model": "Grok 4.8",
       "lab": "xAI",
-      "expectedWindow": "by Dec 15",
+      "expectedWindow": "by Dec 31",
       "expectedDate": "2026-12",
-      "prob": 7,
+      "prob": 47,
       "probAsOf": "2026-12-12",
       "frontier": false,
       "open": false,
@@ -169,6 +169,34 @@
       "late": false,
       "basis": "The small Klein variant shipped open Oct 15; open weights for the full FLUX 3 Image model are still promised.",
       "source": "https://bfl.ai/blog/flux-3-image-klein"
+    },
+    {
+      "model": "Gemini 4 Krypton",
+      "lab": "Google",
+      "expectedWindow": "by Mar 31 2027",
+      "expectedDate": "2027-03",
+      "prob": 44,
+      "probAsOf": "2026-12-12",
+      "frontier": true,
+      "open": false,
+      "status": "rumored",
+      "late": false,
+      "basis": "Testers described an unreleased Gemini 4 checkpoint in November; Google has not confirmed the name, a date or a price.",
+      "source": "https://polymarket.com/event/gemini-krypton-released-byptptpt-20261110"
+    },
+    {
+      "model": "MAI-Code-2.1",
+      "lab": "Microsoft",
+      "expectedWindow": "TBA",
+      "expectedDate": "2026-12",
+      "prob": -1,
+      "probAsOf": null,
+      "frontier": false,
+      "open": false,
+      "status": "confirmed",
+      "late": false,
+      "basis": "Microsoft announced it Dec 10 and says GitHub Copilot and Foundry access is coming soon, with no date.",
+      "source": "https://alphasignal.ai/news/microsoft-s-mai-code-2-1-matches-gpt-6-2-astra-at-one-tenth-the-cost"
     }
   ]
 }
