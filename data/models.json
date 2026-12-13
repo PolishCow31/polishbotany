@@ -7803,6 +7803,73 @@
       "sources": [
         "https://github.com/SkyworkAI/SkyAudio-V1"
       ]
+    },
+    {
+      "name": "Magenta RealTime 3",
+      "lab": "Google DeepMind",
+      "released": "2026-12-08",
+      "params": "2.3B",
+      "context": "—",
+      "modality": "Audio and text to music",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Open-weight music model that listens to live playing and generates synchronized bass, drums or other accompaniment.",
+      "sources": [
+        "https://magenta.withgoogle.com/magenta-realtime-3",
+        "https://huggingface.co/google/magenta-realtime-3"
+      ]
+    },
+    {
+      "name": "Theta-3B",
+      "lab": "Weight Space Labs",
+      "released": "2026-12-08",
+      "params": "3B",
+      "context": "—",
+      "modality": "Model weights in and out",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Research model trained on 50,000 open neural networks that compresses, compares and rebuilds the weights of other models.",
+      "sources": [
+        "https://weightspacelabs.ai/theta/",
+        "https://huggingface.co/weightspacelabs/theta-3B"
+      ]
+    },
+    {
+      "name": "SPECTER3-large",
+      "lab": "Allen Institute for AI",
+      "released": "2026-12-08",
+      "params": "4B",
+      "context": "32K",
+      "modality": "Text to vector",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Embedding model for searching scientific papers and patents that reads full papers rather than only abstracts.",
+      "sources": [
+        "https://allenai.org/blog/specter3",
+        "https://huggingface.co/allenai/specter3-large"
+      ]
+    },
+    {
+      "name": "WeMM-Embedding-Omni-9B",
+      "lab": "Tencent",
+      "released": "2026-12-07",
+      "params": "9B",
+      "context": "—",
+      "modality": "Any media to vector",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Open Apache 2.0 embedding model that places text, images, documents, audio and video in one shared search space.",
+      "sources": [
+        "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B"
+      ]
     }
   ]
 }

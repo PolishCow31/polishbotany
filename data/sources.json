@@ -1,650 +1,7 @@
 {
-  "updated": "2026-12-12T21:00:04-05:00",
+  "updated": "2026-12-13T00:00:05-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
-    {
-      "date": "2026-11-12",
-      "routine": "12AM",
-      "sources": [
-        {
-          "u": "cnbc.com/ai-artificial-intelligence",
-          "url": "https://www.cnbc.com/ai-artificial-intelligence/",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com Nvidia board meeting",
-          "url": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-affair-employee.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com Musk on Huang",
-          "url": "https://www.cnbc.com/2026/11/12/elon-musk-jensen-huang-nvidia-tesla.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com Nvidia board statement",
-          "url": "https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-email-board-of-directors-statement.html",
-          "q": "secondary"
-        },
-        {
-          "u": "axios.com AI week",
-          "url": "https://www.axios.com/2026/11/11/anthropic-ipo-ai-nvidia-midterms",
-          "q": "secondary"
-        },
-        {
-          "u": "technologyreview.com The Download",
-          "url": "https://www.technologyreview.com/2026/11/11/1148424/the-download-preserving-minds-open-ai-risks/",
-          "q": "secondary"
-        },
-        {
-          "u": "llmgateway.io/timeline",
-          "url": "https://llmgateway.io/timeline",
-          "q": "secondary"
-        },
-        {
-          "u": "fool.com Nvidia board vote",
-          "url": "https://www.fool.com/investing/2026/11/11/nvidia-board-may-vote-to-remove-jensen-huang-as-ceo-tonight-here-s-what-investors-need-to-know/",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com GPT Astra",
-          "url": "https://polymarket.com/event/gpt-astra-6pt1-released-byptptpt",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com best model 2026",
-          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com Gemini Flash",
-          "url": "https://polymarket.com/event/next-gemini-flash-model-3pt9-released-byptptpt",
-          "q": "primary"
-        },
-        {
-          "u": "kalshi.com best coding model",
-          "url": "https://kalshi.com/markets/kxcodingmodel/best-ai-coding-model/kxcodingmodel-26dec",
-          "q": "primary"
-        },
-        {
-          "u": "kalshi.com year-end top LLM",
-          "url": "https://kalshi.com/markets/kxllm1/yearend-top-llm/kxllm1-26dec31",
-          "q": "primary"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "routine": "3AM",
-      "sources": [
-        {
-          "u": "polymarket.com/gamma-api",
-          "url": "https://gamma-api.polymarket.com/events?slug=gpt-astra-6pt1-released-byptptpt",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com/best-ai-model-2026",
-          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-          "q": "primary"
-        },
-        {
-          "u": "kalshi.com/yearend-top-llm",
-          "url": "https://kalshi.com/markets/kxllm1/yearend-top-llm/kxllm1-26dec31",
-          "q": "primary"
-        },
-        {
-          "u": "kalshi.com/agi",
-          "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
-          "q": "primary"
-        },
-        {
-          "u": "manifold.markets/qwen4-weights",
-          "url": "https://manifold.markets/Terminator2/will-alibaba-publish-open-weights-f",
-          "q": "primary"
-        },
-        {
-          "u": "nvidianews.nvidia.com/cosmos-3",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai",
-          "q": "primary"
-        },
-        {
-          "u": "cnbc.com/nvidia-board",
-          "url": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-affair-employee.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com/musk-huang",
-          "url": "https://www.cnbc.com/2026/11/12/elon-musk-jensen-huang-nvidia-tesla.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com/anthropic-ipo-range",
-          "url": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com/alibaba-t-head",
-          "url": "https://www.cnbc.com/2026/11/11/alibaba-pr.html",
-          "q": "secondary"
-        },
-        {
-          "u": "axios.com/anthropic-ipo",
-          "url": "https://www.axios.com/2026/11/10/anthropic-ipo-nvidia-stocks-spark",
-          "q": "secondary"
-        },
-        {
-          "u": "axios.com/nvidia-affair",
-          "url": "https://www.axios.com/2026/11/11/nvidia-jensen-huang-affair-shares",
-          "q": "secondary"
-        },
-        {
-          "u": "nature.com/smartwatch-hypertension",
-          "url": "https://www.nature.com/articles/s41586-026-11336-3",
-          "q": "primary"
-        },
-        {
-          "u": "nature.com/autonomous-lab",
-          "url": "https://www.nature.com/articles/s41586-026-11228-6",
-          "q": "primary"
-        },
-        {
-          "u": "cometapi.com/gpt-6-2-astra",
-          "url": "https://www.cometapi.com/gpt-6-2-astra-codex-sightings/",
-          "q": "blog"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "routine": "6AM",
-      "sources": [
-        {
-          "u": "polymarket.com",
-          "url": "https://polymarket.com/event/gpt-astra-6pt1-released-byptptpt",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com",
-          "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com",
-          "url": "https://polymarket.com/event/next-gemini-flash-model-3pt9-released-byptptpt",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com",
-          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-          "q": "primary"
-        },
-        {
-          "u": "kalshi.com",
-          "url": "https://kalshi.com/markets/kxllm1/yearend-top-llm/kxllm1-26dec31",
-          "q": "primary"
-        },
-        {
-          "u": "kalshi.com",
-          "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
-          "q": "primary"
-        },
-        {
-          "u": "manifold.markets",
-          "url": "https://manifold.markets/Terminator2/will-alibaba-publish-open-weights-f",
-          "q": "primary"
-        },
-        {
-          "u": "cnbc.com",
-          "url": "https://cnbc.com/2026/11/12/jensen-huang-nvidia-affair-ceo.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com",
-          "url": "https://www.cnbc.com/2026/11/12/nvidia-nvda-jensen-huang-second-affair.html",
-          "q": "secondary"
-        },
-        {
-          "u": "axios.com",
-          "url": "https://www.axios.com/2026/11/12/jensen-huang-nvidia-board",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com",
-          "url": "https://www.cnbc.com/2026/11/11/stocks-moving-the-most-today-live-updates.html",
-          "q": "secondary"
-        },
-        {
-          "u": "nature.com",
-          "url": "https://www.nature.com/articles/s44184-026-00258-7",
-          "q": "primary"
-        },
-        {
-          "u": "datalearner.com",
-          "url": "https://www.datalearner.com/en/ai-models/pretrained-models/grok-4-8",
-          "q": "blog"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "routine": "9AM",
-      "sources": [
-        {
-          "u": "nvidianews.nvidia.com/news",
-          "url": "https://nvidianews.nvidia.com/news",
-          "q": "primary"
-        },
-        {
-          "u": "siliconangle.com — AlphaGenome 2",
-          "url": "https://siliconangle.com/2026/11/11/google-deepmind-releases-new-advanced-robotics-ai-model-and-next-generation-gene-prediction-model/",
-          "q": "secondary"
-        },
-        {
-          "u": "digitaltoday.co.kr — Gemini Decision",
-          "url": "https://www.digitaltoday.co.kr/en/view/124743/google-enters-decision-model-market-launches-gemini-decision-api",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com — Huang steps down",
-          "url": "https://www.cnbc.com/2026/11/12/nvidia-nvda-jensen-huang-second-affair.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com — chip curbs",
-          "url": "https://www.cnbc.com/2026/11/12/nvidia-trump-jensen-chip-export-controls-china-xi-.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com — analysts on Huang",
-          "url": "https://www.cnbc.com/2026/11/12/jensen-huang-nvidia-affair-ceo.html",
-          "q": "secondary"
-        },
-        {
-          "u": "axios.com — Nvidia succession",
-          "url": "https://www.axios.com/2026/11/09/nvidia-jensen-huang-succession-plan",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com — GPT Astra 6.1+",
-          "url": "https://polymarket.com/event/gpt-astra-6pt1-released-byptptpt",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com — best model 2026",
-          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com — next Claude Opus",
-          "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
-          "q": "secondary"
-        },
-        {
-          "u": "kalshi.com — best AI 2026",
-          "url": "https://kalshi.com/markets/kxllm1/yearend-top-llm/kxllm1-26dec31",
-          "q": "secondary"
-        },
-        {
-          "u": "kalshi.com — AGI by date",
-          "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
-          "q": "secondary"
-        },
-        {
-          "u": "manifold.markets — Qwen 4 weights",
-          "url": "https://manifold.markets/Terminator2/will-alibaba-publish-open-weights-f",
-          "q": "secondary"
-        },
-        {
-          "u": "penchan.co — GPT-6.1 Astra",
-          "url": "https://penchan.co/en/ai/chatgpt/gpt-6-1-astra/",
-          "q": "blog"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "routine": "12PM",
-      "sources": [
-        {
-          "u": "sec.gov · Nvidia 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm",
-          "q": "primary"
-        },
-        {
-          "u": "openrouter.ai/baidu/ernie-5.5-flash-preview",
-          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com · GPT Astra",
-          "url": "https://polymarket.com/event/gpt-astra-6pt1-released-byptptpt",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com · Claude Opus",
-          "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com · best model 2026",
-          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com · Grok 4.8",
-          "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
-          "q": "primary"
-        },
-        {
-          "u": "kalshi.com · best AI 2026",
-          "url": "https://kalshi.com/markets/kxllm1/yearend-top-llm/kxllm1-26dec31",
-          "q": "primary"
-        },
-        {
-          "u": "kalshi.com · coding model",
-          "url": "https://kalshi.com/markets/kxcodingmodel/best-ai-coding-model/kxcodingmodel-26dec",
-          "q": "primary"
-        },
-        {
-          "u": "manifold.markets · Qwen 4 weights",
-          "url": "https://manifold.markets/Terminator2/will-alibaba-publish-open-weights-f",
-          "q": "primary"
-        },
-        {
-          "u": "cnbc.com · Nvidia live updates",
-          "url": "https://www.cnbc.com/2026/11/12/nvidia-jensen-huang-ceo-live-updates.html",
-          "q": "secondary"
-        },
-        {
-          "u": "axios.com · Huang resigns",
-          "url": "https://www.axios.com/2026/11/12/nvidia-jensen-huang-out",
-          "q": "secondary"
-        },
-        {
-          "u": "axios.com · Kress",
-          "url": "https://www.axios.com/2026/11/12/colette-kress-nvidia-interim-ceo-jensen-huang",
-          "q": "secondary"
-        },
-        {
-          "u": "technologyreview.com · The Download",
-          "url": "https://www.technologyreview.com/2026/11/12/1148444/the-download-cop31-climate-talks-cognitive-immortality/",
-          "q": "secondary"
-        },
-        {
-          "u": "llm-stats.com/llm-updates",
-          "url": "https://llm-stats.com/llm-updates",
-          "q": "secondary"
-        },
-        {
-          "u": "orcarouter.ai · Grok 4.8 rollout",
-          "url": "https://www.orcarouter.ai/blog/grok-4-8-limited-rollout-what-we-know",
-          "q": "blog"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "routine": "3PM",
-      "sources": [
-        {
-          "u": "blog.google · Gemini 4 Hydrogen",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-          "q": "primary"
-        },
-        {
-          "u": "blog.google · build with Hydrogen",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com · GPT Astra",
-          "url": "https://polymarket.com/event/gpt-astra-6pt1-released-byptptpt",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com · Gemini Flash",
-          "url": "https://polymarket.com/event/next-gemini-flash-model-3pt9-released-byptptpt",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com · Gemini Pro",
-          "url": "https://polymarket.com/event/next-google-gemini-pro-model-released-byptptpt",
-          "q": "primary"
-        },
-        {
-          "u": "polymarket.com · best model 2026",
-          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-          "q": "primary"
-        },
-        {
-          "u": "kalshi.com · coding model",
-          "url": "https://kalshi.com/markets/kxcodingmodel/best-ai-coding-model/kxcodingmodel-26dec",
-          "q": "primary"
-        },
-        {
-          "u": "kalshi.com · AGI any company",
-          "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
-          "q": "primary"
-        },
-        {
-          "u": "manifold.markets · AGI before 2028",
-          "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
-          "q": "primary"
-        },
-        {
-          "u": "cnbc.com · Nvidia live updates",
-          "url": "https://www.cnbc.com/2026/11/12/nvidia-jensen-huang-ceo-live-updates.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com · AI financing bet",
-          "url": "https://www.cnbc.com/2026/11/12/nvidia-ceo-exit-ai-financing.html",
-          "q": "secondary"
-        },
-        {
-          "u": "the-decoder.com · Hydrogen benchmarks",
-          "url": "https://the-decoder.com/googles-gemini-4-hydrogen-outscores-the-bigger-argon-just-four-weeks-after-its-launch/",
-          "q": "secondary"
-        },
-        {
-          "u": "techbuzz.ai · Hydrogen launch",
-          "url": "https://techbuzz.ai/articles/google-launches-gemini-4-hydrogen-for-agentic-coding",
-          "q": "blog"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "routine": "6PM",
-      "sources": [
-        {
-          "u": "sec.gov Nvidia 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
-          "q": "primary"
-        },
-        {
-          "u": "cnbc.com Nvidia live updates",
-          "url": "https://www.cnbc.com/2026/11/12/nvidia-jensen-huang-ceo-live-updates.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com Nvidia stock close",
-          "url": "https://www.cnbc.com/2026/11/12/nvidia-nvda-jensen-huang-second-affair.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com Colette Kress",
-          "url": "https://www.cnbc.com/2026/11/12/colette-kress-nvidia-cfo-interim-ceo-candidate.html",
-          "q": "secondary"
-        },
-        {
-          "u": "axios.com Huang ouster",
-          "url": "https://www.axios.com/2026/11/12/jensen-huang-nvidia-board",
-          "q": "secondary"
-        },
-        {
-          "u": "axios.com week from hell",
-          "url": "https://www.axios.com/2026/11/11/anthropic-ipo-ai-nvidia-midterms",
-          "q": "secondary"
-        },
-        {
-          "u": "llm-stats.com updates",
-          "url": "https://llm-stats.com/llm-updates",
-          "q": "secondary"
-        },
-        {
-          "u": "pricepertoken.com releases",
-          "url": "https://pricepertoken.com/news/model-releases",
-          "q": "secondary"
-        },
-        {
-          "u": "techbuzz.ai Gemini 4 Hydrogen",
-          "url": "https://techbuzz.ai/articles/google-launches-gemini-4-hydrogen-for-agentic-coding",
-          "q": "secondary"
-        },
-        {
-          "u": "fourweekmba.com Grok 4.8",
-          "url": "https://fourweekmba.com/ai-grok-4-8-in-rl-after-a-57-day-wait-as-xai-dumps-jax-for-cpp/",
-          "q": "blog"
-        },
-        {
-          "u": "polymarket.com GPT Astra",
-          "url": "https://polymarket.com/event/gpt-astra-6pt1-released-byptptpt",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com best model 2026",
-          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-          "q": "secondary"
-        },
-        {
-          "u": "kalshi.com best coding model",
-          "url": "https://kalshi.com/markets/kxcodingmodel/best-ai-coding-model/kxcodingmodel-26dec",
-          "q": "secondary"
-        },
-        {
-          "u": "kalshi.com AGI any company",
-          "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
-          "q": "secondary"
-        },
-        {
-          "u": "manifold.markets AGI before 2028",
-          "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
-          "q": "secondary"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "routine": "9PM",
-      "sources": [
-        {
-          "u": "cnbc.com live updates",
-          "url": "https://www.cnbc.com/2026/11/12/nvidia-jensen-huang-ceo-live-updates.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com Joon Kim",
-          "url": "https://www.cnbc.com/2026/11/12/nvidia-jensen-huang-joon-kim-wachtell-china-spy.html",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com central bank of AI",
-          "url": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-ai-financial-system-risk.html",
-          "q": "secondary"
-        },
-        {
-          "u": "axios.com week from hell",
-          "url": "https://www.axios.com/2026/11/11/anthropic-ipo-ai-nvidia-midterms",
-          "q": "secondary"
-        },
-        {
-          "u": "cnbc.com Anthropic IPO",
-          "url": "https://cnbc.com/2026/11/11/anthropic-ipo-profit-computing-commitments.html",
-          "q": "secondary"
-        },
-        {
-          "u": "llm-stats.com/ai-news",
-          "url": "https://llm-stats.com/ai-news",
-          "q": "secondary"
-        },
-        {
-          "u": "llmgateway.io/timeline",
-          "url": "https://llmgateway.io/timeline",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com/gpt-astra-6pt1-released-byptptpt",
-          "url": "https://polymarket.com/event/gpt-astra-6pt1-released-byptptpt",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com/next-claude-opus-released-byptptpt-20260",
-          "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com/next-grok-model-4pt8-released-by",
-          "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com/next-google-gemini-pro-model-released-by",
-          "url": "https://polymarket.com/event/next-google-gemini-pro-model-released-byptptpt",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com/grok-5-released-byptptpt-202607101955209",
-          "url": "https://polymarket.com/event/grok-5-released-byptptpt-20260710195520919",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com/claude-6-released-byptptpt",
-          "url": "https://polymarket.com/event/claude-6-released-byptptpt",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com/next-deepseek-pro-released-byptptpt",
-          "url": "https://polymarket.com/event/next-deepseek-pro-released-byptptpt",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com/next-gemini-flash-model-3pt9-released-by",
-          "url": "https://polymarket.com/event/next-gemini-flash-model-3pt9-released-byptptpt",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com/which-company-has-best-ai-model-end-of-2",
-          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com/which-company-has-the-best-ai-agent-end-",
-          "url": "https://polymarket.com/event/which-company-has-the-best-ai-agent-end-of-december-2026",
-          "q": "secondary"
-        },
-        {
-          "u": "polymarket.com/openai-announces-it-has-achieved-agi-bef",
-          "url": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027",
-          "q": "secondary"
-        },
-        {
-          "u": "manifold.markets",
-          "url": "https://manifold.markets/AlanTuring/will-the-arc-agi-grand-prize-be-cla-svtrhb42tx",
-          "q": "secondary"
-        },
-        {
-          "u": "manifold.markets",
-          "url": "https://manifold.markets/RationalHippy/will-an-autonomous-agent-resolve-90-97377876242a",
-          "q": "secondary"
-        },
-        {
-          "u": "manifold.markets",
-          "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
-          "q": "secondary"
-        }
-      ]
-    },
     {
       "date": "2026-11-13",
       "routine": "12AM",
@@ -18145,6 +17502,202 @@
         {
           "u": "manifold.markets/RemNi/will-we-get-agi-before-20",
           "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2030",
+          "q": "primary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "routine": "12AM",
+      "sources": [
+        {
+          "u": "mrubinst.github.io ERH Lean check",
+          "url": "https://mrubinst.github.io/openai-erh-lean-check/",
+          "q": "primary"
+        },
+        {
+          "u": "help.openai.com model release notes",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "q": "primary"
+        },
+        {
+          "u": "anthropic.com/news",
+          "url": "https://www.anthropic.com/news",
+          "q": "primary"
+        },
+        {
+          "u": "docs.grok.com/release-notes",
+          "url": "https://docs.grok.com/release-notes",
+          "q": "primary"
+        },
+        {
+          "u": "aistudio.google.com changelog",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "q": "primary"
+        },
+        {
+          "u": "api-docs.deepseek.com/updates",
+          "url": "https://api-docs.deepseek.com/updates",
+          "q": "primary"
+        },
+        {
+          "u": "magenta.withgoogle.com",
+          "url": "https://magenta.withgoogle.com/magenta-realtime-3",
+          "q": "primary"
+        },
+        {
+          "u": "weightspacelabs.ai/theta",
+          "url": "https://weightspacelabs.ai/theta/",
+          "q": "primary"
+        },
+        {
+          "u": "allenai.org/blog/specter3",
+          "url": "https://allenai.org/blog/specter3",
+          "q": "primary"
+        },
+        {
+          "u": "huggingface.co WeMM-Embedding-Omni-9B",
+          "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B",
+          "q": "primary"
+        },
+        {
+          "u": "officechai.com OpenAI proofs",
+          "url": "https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims/",
+          "q": "secondary"
+        },
+        {
+          "u": "cellcog.ai OpenAI proofs",
+          "url": "https://cellcog.ai/blog/openai-abc-riemann-proofs/",
+          "q": "blog"
+        },
+        {
+          "u": "pricepertoken.com model releases",
+          "url": "https://pricepertoken.com/news/model-releases",
+          "q": "secondary"
+        },
+        {
+          "u": "dentro.de/ai/news",
+          "url": "https://dentro.de/ai/news/",
+          "q": "blog"
+        },
+        {
+          "u": "beevr.ai December releases",
+          "url": "https://beevr.ai/blog/ai-model-releases-december-2026",
+          "q": "blog"
+        },
+        {
+          "u": "themodelgap.com",
+          "url": "https://themodelgap.com/new-ai-models",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com AI",
+          "url": "https://www.cnbc.com/ai-artificial-intelligence/",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc: Amazon's Fauna wants to build 'robots fo",
+          "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc: Trump's role in Huang return draws incre",
+          "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc: Forward-deployed engineers: The six-figu",
+          "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+          "q": "secondary"
+        },
+        {
+          "u": "ieee spectrum: Humans Have Rights. Machines Do Not",
+          "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+          "q": "secondary"
+        },
+        {
+          "u": "nature: ‘Almost all important scientific discove",
+          "url": "https://www.nature.com/articles/d41586-026-04061-4",
+          "q": "secondary"
+        },
+        {
+          "u": "nature: AI researchers’ big fear: being responsi",
+          "url": "https://www.nature.com/articles/d41586-026-04063-2",
+          "q": "secondary"
+        },
+        {
+          "u": "polymarket: Which company has best AI model end of 2026?",
+          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi: Which AI company will have the best coding mo",
+          "url": "https://kalshi.com/markets/kxcodingmodel/best-ai-coding-model/kxcodingmodel-26dec",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi: Best AI at the end of 2026? (Arena AI)",
+          "url": "https://kalshi.com/markets/kxllm1/yearend-top-llm/kxllm1-26dec31",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket: Which company has the best AI Agent end of De",
+          "url": "https://polymarket.com/event/which-company-has-the-best-ai-agent-end-of-december-2026",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket: Next Claude Sonnet (5.6+) released by...?",
+          "url": "https://polymarket.com/event/next-claude-sonnet-5pt6-released-byptptpt-20260929100500000",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket: Next Claude Opus (5.6+) released by...?",
+          "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket: Next GPT Sol (6.3+) released by...?",
+          "url": "https://polymarket.com/event/next-gpt-sol-6pt3-released-byptptpt",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket: Next Grok Model (4.8+) released by...?",
+          "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket: Next Fable Model (5.3+) released by...?",
+          "url": "https://polymarket.com/event/next-fable-model-5pt3-released-byptptpt",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket: Anthropic's \"Model 7\" released by...?",
+          "url": "https://polymarket.com/event/anthropics-model-7-released-by",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket: Gemini Krypton released by...?",
+          "url": "https://polymarket.com/event/gemini-krypton-released-byptptpt-20261110",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket: Claude 6 released by...?",
+          "url": "https://polymarket.com/event/claude-6-released-byptptpt",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket: GPT Astra 6.3+: HLE-Diamond Debut?",
+          "url": "https://polymarket.com/event/gpt-astra-6pt3-hle-diamond-debut-20261208",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket: P vs NP proven equal or unequal by end of 202",
+          "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi: When will any company achieve AGI?",
+          "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
           "q": "primary"
         }
       ]
