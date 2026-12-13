@@ -6787,10 +6787,11 @@
       },
       "milestone": false,
       "status": "live",
-      "notable": "A looped small model that runs its middle layers three times per token, small enough for a laptop, with Apache 2.0 weights.",
+      "notable": "A looped small model that runs its middle layers three times per token, with Apache 2.0 weights and a raw base version for researchers.",
       "sources": [
         "https://thinkingmachines.ai/news/inkling-2-mini/",
-        "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+        "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "https://thinkingmachines.ai/news/inkling-2-mini-base"
       ]
     },
     {
@@ -7869,6 +7870,57 @@
       "notable": "Open Apache 2.0 embedding model that places text, images, documents, audio and video in one shared search space.",
       "sources": [
         "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B"
+      ]
+    },
+    {
+      "name": "ETA0-27B",
+      "lab": "OpenMOSS / Shanghai Innovation Institute",
+      "released": "2026-12-12",
+      "params": "27B",
+      "context": "262K",
+      "modality": "text + image in, text out",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Open robot-control agent, fine-tuned from Qwen3.8-27B, that reads camera views and issues step-by-step tool calls.",
+      "sources": [
+        "https://huggingface.co/OpenMOSS-Team/ETA0-27B",
+        "https://github.com/OpenMOSS/OpenETA"
+      ]
+    },
+    {
+      "name": "ACE Music V1 Flash",
+      "lab": "ACE Music",
+      "released": "2026-12-11",
+      "params": "undisclosed",
+      "context": "—",
+      "modality": "Text to music",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Downloadable song generator that writes full tracks of up to 10 minutes in 30 languages on a home computer.",
+      "sources": [
+        "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+      ]
+    },
+    {
+      "name": "Dexter-1 0.8B",
+      "lab": "Steelman Labs",
+      "released": "2026-12-10",
+      "params": "0.8B",
+      "context": "—",
+      "modality": "Screen video to mouse",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Tiny open model that watches a screen as video and moves the mouse, letting a larger model handle the planning.",
+      "sources": [
+        "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+        "https://steelmanlabs.com/blog/dexter-1-08b"
       ]
     }
   ]
