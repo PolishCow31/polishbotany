@@ -8005,6 +8005,79 @@
         "https://huggingface.co/internlm/Sage-Evolve-35B",
         "https://sage-evolve.github.io/"
       ]
+    },
+    {
+      "name": "Haru-122B-A10B-Preview",
+      "lab": "higurashi",
+      "released": "2026-12-03",
+      "params": "122B / 10B active",
+      "context": "—",
+      "modality": "Speech and text",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "preview",
+      "notable": "Open voice model from Japan that listens and speaks at the same time, as people do on a phone call.",
+      "sources": [
+        "https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview",
+        "https://gigazine.net/gsc_news/en/20261204-haru-122b-a10b-preview/"
+      ]
+    },
+    {
+      "name": "MiniCPM5-15B-A2.5B",
+      "lab": "OpenBMB",
+      "released": "2026-12-03",
+      "params": "15B / 2.5B active",
+      "context": "524K",
+      "modality": "Text",
+      "open": true,
+      "benchmarks": {
+        "GPQA Diamond": 84.4,
+        "AIME 2026": 95.8,
+        "SWE-bench Verified": 68.4,
+        "AA-Index": 11,
+        "Terminal-Bench 4.0 (AA)": 0.0
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "Open model built to run AI agents directly on phones and PCs, keeping the user's data on the device.",
+      "sources": [
+        "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+        "https://ai-tldr.dev/releases/openbmb-minicpm5-15b-a2-5b/"
+      ]
+    },
+    {
+      "name": "Unlimited-SVG",
+      "lab": "Baidu",
+      "released": "2026-12-01",
+      "params": "3.3B / 0.5B active",
+      "context": "32K",
+      "modality": "Image to SVG",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Open model that redraws any picture as an editable vector graphic, small enough to run locally.",
+      "sources": [
+        "https://huggingface.co/baidu/Unlimited-SVG",
+        "https://github.com/baidu/Unlimited-SVG"
+      ]
+    },
+    {
+      "name": "RM-1",
+      "lab": "Reflection Robotics",
+      "released": "2026-12-09",
+      "params": "—",
+      "context": "—",
+      "modality": "Robot control",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "preview",
+      "notable": "Factory-arm model meant to learn tasks such as sorting and fastening from a brief demonstration.",
+      "sources": [
+        "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+      ]
     }
   ]
 }
