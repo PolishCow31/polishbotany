@@ -4935,7 +4935,7 @@
         "Decision Index 0.2.1": 61.7
       },
       "milestone": false,
-      "status": "preview",
+      "status": "superseded",
       "notable": "A decision model that picks from preset answers instead of writing text, reading long documents and screens in about a second.",
       "sources": [
         "https://subq.ai/introducing-subq-snap",
@@ -7921,6 +7921,89 @@
       "sources": [
         "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
         "https://steelmanlabs.com/blog/dexter-1-08b"
+      ]
+    },
+    {
+      "name": "FLUX 3.1 Image",
+      "lab": "Black Forest Labs",
+      "released": "2026-12-03",
+      "params": "undisclosed",
+      "context": "—",
+      "modality": "text + image in, image out",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Image generator and editor that returns a picture in about three seconds and can change only a brushed-over area.",
+      "sources": [
+        "https://bfl.ai/blog/flux-3-1"
+      ]
+    },
+    {
+      "name": "SubQ Snap 1.3",
+      "lab": "Subquadratic",
+      "released": "2026-12-07",
+      "params": "undisclosed",
+      "context": "384K",
+      "modality": "Text, image in; choice out",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Decision model that answers up to 256 questions in one call, sixteen times more than its predecessor.",
+      "sources": [
+        "https://subq.ai/subq-snap-1-3",
+        "https://docs.subq.ai/using-the-api/release-notes/"
+      ]
+    },
+    {
+      "name": "Familiar-1",
+      "lab": "Familiar",
+      "released": "2026-12-08",
+      "params": "27B",
+      "context": "—",
+      "modality": "speech in, speech out",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Voice model that listens and talks at once, reasoning by itself instead of handing questions to a separate text model.",
+      "sources": [
+        "https://familiar.io/blog/introducing-familiar-1"
+      ]
+    },
+    {
+      "name": "Nex N3-266B-Base",
+      "lab": "Shanghai Innovation Institute",
+      "released": "2026-12-08",
+      "params": "265B / 13.8B active",
+      "context": "1M",
+      "modality": "text in, text out",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Raw open base model released with its pretraining data, meant for researchers to fine-tune rather than chat with.",
+      "sources": [
+        "https://huggingface.co/nex-agi/Nex-N3-266B-Base",
+        "https://github.com/sii-nex/Nex-N3-266B-Base"
+      ]
+    },
+    {
+      "name": "Sage-Evolve-35B",
+      "lab": "Shanghai AI Laboratory",
+      "released": "2026-12",
+      "params": "35B",
+      "context": "—",
+      "modality": "text in, text out",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Open model improved by automated research agents that diagnose weak spots, build training data and retrain in a loop.",
+      "sources": [
+        "https://huggingface.co/internlm/Sage-Evolve-35B",
+        "https://sage-evolve.github.io/"
       ]
     }
   ]
