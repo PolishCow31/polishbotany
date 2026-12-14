@@ -3943,8 +3943,8 @@
         "Terminal-Bench 4.0 (AA)": 1.0
       },
       "milestone": false,
-      "status": "live",
-      "notable": "Upstage's compact agentic model: a 35B sparse mixture-of-experts with 3B active parameters, 512K context and up to 128K output tokens, with reasoning, tool calling and structured outputs in English, Korean and Japanese. List price $0.10/$0.40 per million tokens, halved through Oct 22. No open weights and no published benchmarks at launch. Shipped alongside Solar Jev, a decision endpoint that returns a choice or probability instead of prose.",
+      "status": "superseded",
+      "notable": "Upstage's earlier compact agent model, replaced by Solar Mini 4.5 and due to retire on Dec 30, 2026.",
       "sources": [
         "https://www.orcarouter.ai/blog/solar-mini-4-release",
         "https://openrouter.ai/upstage/solar-mini4",
@@ -8127,6 +8127,82 @@
       "notable": "Predicts which enzymes switch specific proteins on or off inside cells, a process that goes wrong in many cancers.",
       "sources": [
         "https://www.nature.com/articles/d41586-026-04042-7"
+      ]
+    },
+    {
+      "name": "Solar Mini 4.5",
+      "lab": "Upstage",
+      "released": "2026-12-03",
+      "params": "34B MoE 3B active",
+      "context": "512K",
+      "modality": "Text, reasoning",
+      "open": false,
+      "benchmarks": {
+        "AA-Index": 24
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "Upstage's small agent model for coding and long documents, compact enough to run on a single 80GB graphics chip.",
+      "sources": [
+        "https://www.upstage.ai/blog/en/solar-mini-4-5",
+        "https://openrouter.ai/upstage/solar-mini-4-5",
+        "https://www.upstage.ai/pricing/api"
+      ]
+    },
+    {
+      "name": "SANA-Video 2.5",
+      "lab": "NVIDIA",
+      "released": "2026-12-07",
+      "params": "16B",
+      "context": "—",
+      "modality": "Text to video with audio",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "NVIDIA's open video model generates clips of up to 15 seconds with matching speech, sound effects and music in one pass.",
+      "sources": [
+        "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+        "https://nvlabs.github.io/Sana/Video25/",
+        "https://comfyui-wiki.com/en/news/2026-12-07-sana-video-2-5"
+      ]
+    },
+    {
+      "name": "Lumine 2",
+      "lab": "Lumine Research",
+      "released": "2026-12",
+      "params": "9B",
+      "context": "—",
+      "modality": "Vision, game control",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "An open game-playing agent whose makers say it finished the full Cyberpunk 2077 main story using only the screen, keyboard and mouse.",
+      "sources": [
+        "https://huggingface.co/LumineResearch/Lumine2",
+        "https://github.com/LumineResearch/Lumine2"
+      ]
+    },
+    {
+      "name": "Solar Pro 4",
+      "lab": "Upstage",
+      "released": "2026-08",
+      "params": "undisclosed",
+      "context": "512K",
+      "modality": "Text, reasoning",
+      "open": false,
+      "benchmarks": {
+        "AA-Index": 14,
+        "Terminal-Bench 4.0 (AA)": 0.0
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "The Korean lab's flagship, built to carry multi-step office and terminal work through to a finished document.",
+      "sources": [
+        "https://www.upstage.ai/blog/en/solar-pro-4",
+        "https://artificialanalysis.ai/articles/upstage-solar-pro-4",
+        "https://www.upstage.ai/pricing/api"
       ]
     }
   ]
