@@ -8265,6 +8265,39 @@
         "https://bfl.ai/blog/flux-3-1-video",
         "https://docs.bfl.ml/release-notes"
       ]
+    },
+    {
+      "name": "MAI-Transcribe-2.5",
+      "lab": "Microsoft AI",
+      "released": "2026-12-03",
+      "params": "undisclosed",
+      "context": "—",
+      "modality": "audio in, text out",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "preview",
+      "notable": "Microsoft's most accurate transcription model covers 65 languages and runs twice as fast as MAI-Transcribe-2, the company says.",
+      "sources": [
+        "https://techcommunity.microsoft.com/blog/-/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10/4578746"
+      ]
+    },
+    {
+      "name": "Chronos-3",
+      "lab": "Amazon",
+      "released": "2026-12-04",
+      "params": "25M to 1.5B",
+      "context": "32,768",
+      "modality": "time series + text in",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Open family of five forecasting models that predicts sales, demand or electricity load and adjusts its forecast to written notes.",
+      "sources": [
+        "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+        "https://huggingface.co/amazon/chronos-3-large"
+      ]
     }
   ]
 }
