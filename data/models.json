@@ -5124,7 +5124,7 @@
         "Terminal-Bench 4.0 (AA)": 33.8
       },
       "milestone": false,
-      "status": "live",
+      "status": "superseded",
       "notable": "Refreshed V4.1-Flash build that scores higher on agent coding while finishing tasks faster with shorter answers, shipped with open weights.",
       "sources": [
         "https://api-docs.deepseek.com/news/news261017",
@@ -8203,6 +8203,29 @@
         "https://www.upstage.ai/blog/en/solar-pro-4",
         "https://artificialanalysis.ai/articles/upstage-solar-pro-4",
         "https://www.upstage.ai/pricing/api"
+      ]
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "lab": "DeepSeek",
+      "released": "2026-12-14",
+      "params": "763B MoE",
+      "context": "1M",
+      "modality": "text + image in, text out",
+      "open": true,
+      "benchmarks": {
+        "Terminal-Bench 4.1": 61.1,
+        "Terminal-Bench Science 0.1": 46.5,
+        "SWE-sweep": 13.1,
+        "OSWorld 2.1": 83.3,
+        "THU-ResearchMath": 65.7
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "Second refresh of V4.1-Flash, with MIT-licensed weights, stronger long-running agent work and parallel tool calls that shorten waiting time.",
+      "sources": [
+        "https://api-docs.deepseek.com/updates/",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
       ]
     }
   ]
