@@ -4400,7 +4400,7 @@
       },
       "milestone": false,
       "status": "live",
-      "notable": "Open German-English model built and trained in Europe for governments and regulated industry to run on their own hardware.",
+      "notable": "Open German-English model for governments and regulated industry to run themselves; Aleph Alpha now calls it Bienenelfe 1.0.",
       "sources": [
         "https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/",
         "https://huggingface.co/Aleph-Alpha/Kolibri-1"
@@ -8077,6 +8077,56 @@
       "notable": "Factory-arm model meant to learn tasks such as sorting and fastening from a brief demonstration.",
       "sources": [
         "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+      ]
+    },
+    {
+      "name": "Bienenelfe-Mini",
+      "lab": "Aleph Alpha",
+      "released": "2026-12-12",
+      "params": "11.9B, 0.65B active",
+      "context": "256K",
+      "modality": "Text",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Small German-English reasoning model for researchers, released with a copy saved after each stage of its training.",
+      "sources": [
+        "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+        "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini"
+      ]
+    },
+    {
+      "name": "Bienenelfe 1.1",
+      "lab": "Aleph Alpha",
+      "released": "2026-11-23",
+      "params": "75B, 3.4B active",
+      "context": "256K",
+      "modality": "Text",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Successor to Kolibri that needs 3.4 times less computing time per task, by its maker's measure.",
+      "sources": [
+        "https://aleph-alpha.com/en/blog/bienenelfe-1-1/",
+        "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1"
+      ]
+    },
+    {
+      "name": "AlphaFold Kinome",
+      "lab": "Google DeepMind",
+      "released": "2026-12-10",
+      "params": "—",
+      "context": "—",
+      "modality": "Protein sequences",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "preview",
+      "notable": "Predicts which enzymes switch specific proteins on or off inside cells, a process that goes wrong in many cancers.",
+      "sources": [
+        "https://www.nature.com/articles/d41586-026-04042-7"
       ]
     }
   ]
