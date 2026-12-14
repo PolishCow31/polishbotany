@@ -8227,6 +8227,44 @@
         "https://api-docs.deepseek.com/updates/",
         "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
       ]
+    },
+    {
+      "name": "Fish Audio Realtime1-Mini",
+      "lab": "Fish Audio",
+      "released": "2026-12-14",
+      "params": "35B MoE, 3B active",
+      "context": "262K",
+      "modality": "audio + text in, text out",
+      "open": true,
+      "benchmarks": {
+        "Audio MultiChallenge": 63.6,
+        "MMSU": 84.3,
+        "MMAR": 72.0
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "Open-weight core of a phone-call voice agent that hears raw audio, reasons, then replies or calls tools without transcribing first.",
+      "sources": [
+        "https://fish.audio/blog/fish-audio-realtime1-mini/",
+        "https://huggingface.co/fishaudio/realtime1-mini-thinker"
+      ]
+    },
+    {
+      "name": "FLUX 3.1 Video",
+      "lab": "Black Forest Labs",
+      "released": "2026-12-09",
+      "params": "undisclosed",
+      "context": "—",
+      "modality": "text/image/video/audio to video",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Video generator that combines up to eight images, clips and audio files in one request and adds matching sound.",
+      "sources": [
+        "https://bfl.ai/blog/flux-3-1-video",
+        "https://docs.bfl.ml/release-notes"
+      ]
     }
   ]
 }
