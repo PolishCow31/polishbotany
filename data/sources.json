@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:00:05-05:00",
+  "updated": "2026-12-15T06:00:04-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -19631,6 +19631,77 @@
           "u": "manifold.markets AGI 2030",
           "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2030",
           "q": "secondary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "routine": "6AM",
+      "sources": [
+        {
+          "u": "polymarket.com (gamma API)",
+          "url": "https://gamma-api.polymarket.com/events?slug=next-claude-opus-released-byptptpt-20260923144500000",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi.com (events API)",
+          "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXAGICO-COMP",
+          "q": "primary"
+        },
+        {
+          "u": "manifold.markets",
+          "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
+          "q": "primary"
+        },
+        {
+          "u": "docs.x.ai/release-notes",
+          "url": "https://docs.x.ai/release-notes",
+          "q": "primary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com",
+          "url": "https://www.axios.com/2026/12/15/ai-anthropic-claude-work",
+          "q": "secondary"
+        },
+        {
+          "u": "technologyreview.com",
+          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+          "q": "secondary"
+        },
+        {
+          "u": "nature.com",
+          "url": "https://www.nature.com/articles/d41586-026-04079-8",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com",
+          "url": "https://www.axios.com/2026/12/11/nvidia-financing-nscale-ai",
+          "q": "secondary"
+        },
+        {
+          "u": "llmgateway.io/timeline",
+          "url": "https://llmgateway.io/timeline",
+          "q": "blog"
+        },
+        {
+          "u": "testingcatalog.com",
+          "url": "https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date",
+          "q": "blog"
         }
       ]
     }
