@@ -6272,7 +6272,7 @@
       "open": false,
       "benchmarks": {},
       "milestone": false,
-      "status": "preview",
+      "status": "superseded",
       "notable": "Answers only yes/no, multiple-choice and rating questions with a confidence score, at about one-fifth of Flash-Lite's cost.",
       "sources": [
         "https://www.digitaltoday.co.kr/en/view/124743/google-enters-decision-model-market-launches-gemini-decision-api"
@@ -8315,6 +8315,56 @@
       "sources": [
         "https://blogs.nvidia.com/blog/neurips-open-models-research/",
         "https://huggingface.co/collections/nvidia/nemotron-labs-sigma"
+      ]
+    },
+    {
+      "name": "Lyria 4",
+      "lab": "Google DeepMind",
+      "released": "2026-12-15",
+      "params": "undisclosed",
+      "context": "—",
+      "modality": "Text/audio to music",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Plans a full song before generating, builds around your own recordings, and edits single sections or instrument stems.",
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+        "https://openrouter.ai/google/lyria-4"
+      ]
+    },
+    {
+      "name": "Gemini Decision 2",
+      "lab": "Google DeepMind",
+      "released": "2026-12-15",
+      "params": "undisclosed",
+      "context": "256K",
+      "modality": "Text, image, audio, video, PDF in",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Google's second decision model returns option probabilities instead of text, now with native multimodal input and faster responses.",
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      ]
+    },
+    {
+      "name": "Juice 1",
+      "lab": "MagicPath",
+      "released": "2026-12-15",
+      "params": "undisclosed",
+      "context": "32K",
+      "modality": "Text/image to web page",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "A design model that turns a page description plus up to four reference images into one complete web page.",
+      "sources": [
+        "https://openrouter.ai/juice/juice-1"
       ]
     }
   ]
