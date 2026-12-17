@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:00:03-05:00",
+  "updated": "2026-12-17T06:00:04-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -19601,6 +19601,87 @@
           "u": "polymarket best AI model 2026",
           "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
           "q": "secondary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "routine": "6AM",
+      "sources": [
+        {
+          "u": "polymarket.com (gamma API)",
+          "url": "https://gamma-api.polymarket.com/events?slug=best-ai-lab-end-of-february-2027",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/next-claude-opus",
+          "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/gemini-krypton",
+          "url": "https://polymarket.com/event/gemini-krypton-released-byptptpt-20261110",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi.com/kxagico",
+          "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
+          "q": "primary"
+        },
+        {
+          "u": "kalshi.com/kxllm1",
+          "url": "https://kalshi.com/markets/kxllm1/yearend-top-llm/kxllm1-26dec31",
+          "q": "primary"
+        },
+        {
+          "u": "manifold.markets/agi-before-2028",
+          "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
+          "q": "primary"
+        },
+        {
+          "u": "technologyreview.com/charts-ai-2026",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com/tim-scott-chips",
+          "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com/four-states-sue",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com/jeffries-ai-bill",
+          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+          "q": "secondary"
+        },
+        {
+          "u": "science.org/openai-foundation",
+          "url": "https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research",
+          "q": "secondary"
+        },
+        {
+          "u": "spectrum.ieee.org/aurora",
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "q": "secondary"
+        },
+        {
+          "u": "docs.x.ai/release-notes",
+          "url": "https://docs.x.ai/release-notes",
+          "q": "primary"
+        },
+        {
+          "u": "nvidianews.nvidia.com/cosmos-3",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai",
+          "q": "primary"
+        },
+        {
+          "u": "testingcatalog.com/grok-4-8",
+          "url": "https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date",
+          "q": "blog"
         }
       ]
     }
