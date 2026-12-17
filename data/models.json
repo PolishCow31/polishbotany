@@ -8401,6 +8401,72 @@
         "https://technode.com/2026/12/16/alibaba-upgrades-happyoyster-world-model-with-real-time-text-control/",
         "https://www.alibabacloud.com/blog/alibaba-unveils-happyoyster-1-5-world-model-and-qwen-audio-3-1-live-voice-model_603892"
       ]
+    },
+    {
+      "name": "Fugu Max v2",
+      "lab": "Sakana AI",
+      "released": "2026-12-15",
+      "params": "—",
+      "context": "—",
+      "modality": "text, image",
+      "open": false,
+      "benchmarks": {
+        "Terminal-Bench 4.0": 72.2
+      },
+      "milestone": false,
+      "status": "live",
+      "notable": "An orchestration model that routes work across open and closed models; it is the default engine in Sakana's new open-source coding agent.",
+      "sources": [
+        "https://sakana.ai/sakana-code-release/"
+      ]
+    },
+    {
+      "name": "Dust 9B",
+      "lab": "Sandflow",
+      "released": "2026-12-15",
+      "params": "9B",
+      "context": "—",
+      "modality": "text, image to 3D code",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Open model that turns a sentence or a few images into a Python program that builds a 3D asset in Blender.",
+      "sources": [
+        "https://sandflow.ai/press/dust-9b/"
+      ]
+    },
+    {
+      "name": "Nemotron 3.5 Decision",
+      "lab": "NVIDIA",
+      "released": "2026-12-15",
+      "params": "8B",
+      "context": "—",
+      "modality": "text to option probabilities",
+      "open": true,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Small open model that scores a list of options for AI agents instead of writing text, deciding in about 18 milliseconds.",
+      "sources": [
+        "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+      ]
+    },
+    {
+      "name": "PixVerse V7",
+      "lab": "PixVerse",
+      "released": "2026-12-15",
+      "params": "—",
+      "context": "—",
+      "modality": "text, image, audio to video",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "live",
+      "notable": "Video model that generates up to 60 seconds of continuous multi-shot video with native audio in one pass, in beta.",
+      "sources": [
+        "https://pixverse.ai/en/blog/pixverse-unveils-v7"
+      ]
     }
   ]
 }
