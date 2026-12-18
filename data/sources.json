@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:00:05-05:00",
+  "updated": "2026-12-18T18:00:05-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -19675,6 +19675,52 @@
           "u": "cnbc.com Daniela Amodei",
           "url": "https://cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
           "q": "secondary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "routine": "6PM",
+      "sources": [
+        {
+          "u": "polymarket.com (gamma API)",
+          "url": "https://gamma-api.polymarket.com/events?slug=next-claude-opus-released-byptptpt-20260923144500000",
+          "q": "primary"
+        },
+        {
+          "u": "docs.x.ai/release-notes",
+          "url": "https://docs.x.ai/release-notes",
+          "q": "primary"
+        },
+        {
+          "u": "nature.com",
+          "url": "https://www.nature.com/articles/d41586-026-04156-y",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+          "q": "secondary"
+        },
+        {
+          "u": "mindstudio.ai",
+          "url": "https://www.mindstudio.ai/blog/claude-opus-5-6-stealth-testing",
+          "q": "blog"
         }
       ]
     }
