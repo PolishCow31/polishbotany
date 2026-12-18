@@ -8569,6 +8569,58 @@
         "https://huggingface.co/PleIAs/Pleias-OCR",
         "https://aiweekly.co/alerts/pleias-ships-28m-param-pleias-ocr-under-mit-license"
       ]
+    },
+    {
+      "name": "Mistral 5 Flash",
+      "lab": "Mistral AI",
+      "released": "2026-12-17",
+      "params": "422B MoE, 24B active",
+      "context": "1M",
+      "modality": "text, image in; text out",
+      "open": true,
+      "benchmarks": {
+        "AA-Index": 40
+      },
+      "milestone": false,
+      "status": "preview",
+      "notable": "Mistral's open-weight preview built with Nvidia, matching larger DeepSeek, GLM and Qwen models at a fraction of their size.",
+      "sources": [
+        "https://mistral.ai/news/mistral-5/",
+        "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+      ]
+    },
+    {
+      "name": "Mistral 5 Nano",
+      "lab": "Mistral AI",
+      "released": "2026-12-17",
+      "params": "95B MoE, 7B active",
+      "context": "1M",
+      "modality": "text, image in; text out",
+      "open": true,
+      "benchmarks": {
+        "AA-Index": 36
+      },
+      "milestone": false,
+      "status": "preview",
+      "notable": "A 95B open-weight preview that runs on one Nvidia Hopper GPU and beats Mistral Large 4 while running far faster.",
+      "sources": [
+        "https://mistral.ai/news/mistral-5/",
+        "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      ]
+    },
+    {
+      "name": "Inkling Interaction",
+      "lab": "Thinking Machines Lab",
+      "released": "2026-12-17",
+      "modality": "audio, video, text; real-time",
+      "open": false,
+      "benchmarks": {},
+      "milestone": false,
+      "status": "preview",
+      "notable": "A real-time model that listens, watches and talks at once, forking side tasks while the conversation continues.",
+      "sources": [
+        "https://thinkingmachines.ai/news/inkling-interaction/"
+      ]
     }
   ]
 }
