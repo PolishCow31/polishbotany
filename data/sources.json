@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:00:03-05:00",
+  "updated": "2026-12-18T03:00:05-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -19334,6 +19334,87 @@
         {
           "u": "llmgateway.io/timeline",
           "url": "https://llmgateway.io/timeline",
+          "q": "blog"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "routine": "3AM",
+      "sources": [
+        {
+          "u": "polymarket.com (gamma API)",
+          "url": "https://gamma-api.polymarket.com/events?slug=next-grok-model-4pt8-released-by",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/next-claude-opus",
+          "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/best-ai-model-2026",
+          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+          "q": "primary"
+        },
+        {
+          "u": "huggingface.co/PleIAs",
+          "url": "https://huggingface.co/PleIAs/Pleias-OCR",
+          "q": "primary"
+        },
+        {
+          "u": "fortune.com",
+          "url": "https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/",
+          "q": "secondary"
+        },
+        {
+          "u": "unite.ai",
+          "url": "https://www.unite.ai/pi-1-puts-robot-actions-at-the-center-of-foundation-model-training/",
+          "q": "secondary"
+        },
+        {
+          "u": "aiweekly.co",
+          "url": "https://aiweekly.co/alerts/pleias-ships-28m-param-pleias-ocr-under-mit-license",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com",
+          "url": "https://cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+          "q": "secondary"
+        },
+        {
+          "u": "technologyreview.com",
+          "url": "https://technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
+          "q": "secondary"
+        },
+        {
+          "u": "technologyreview.com",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+          "q": "secondary"
+        },
+        {
+          "u": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "q": "secondary"
+        },
+        {
+          "u": "theneuron.ai",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/",
+          "q": "blog"
+        },
+        {
+          "u": "createmotion.io",
+          "url": "https://createmotion.io/guides/claude-opus-5-6-release-status/",
           "q": "blog"
         }
       ]
