@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:00:04-05:00",
+  "updated": "2026-12-18T09:00:01-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -19477,6 +19477,67 @@
           "u": "orcarouter.ai/blog",
           "url": "https://www.orcarouter.ai/blog/grok-4-8-limited-rollout-what-we-know",
           "q": "blog"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "routine": "9AM",
+      "sources": [
+        {
+          "u": "polymarket.com (gamma API)",
+          "url": "https://gamma-api.polymarket.com/events?slug=next-grok-model-4pt8-released-by",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/best-ai-model-2026",
+          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+          "q": "primary"
+        },
+        {
+          "u": "llm-stats.com/llm-updates",
+          "url": "https://llm-stats.com/llm-updates",
+          "q": "secondary"
+        },
+        {
+          "u": "pricepertoken.com/news",
+          "url": "https://pricepertoken.com/news/model-releases",
+          "q": "secondary"
+        },
+        {
+          "u": "techcrunch.com/thinking-machines",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "q": "secondary"
+        },
+        {
+          "u": "docs.x.ai/release-notes",
+          "url": "https://docs.x.ai/release-notes",
+          "q": "primary"
+        },
+        {
+          "u": "openai.com/meet-skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "q": "primary"
+        },
+        {
+          "u": "cnbc.com/anthropic-nasdaq-100",
+          "url": "https://cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com/micron-fab",
+          "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com/goolsbee-ai-inflation",
+          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+          "q": "secondary"
+        },
+        {
+          "u": "nature.com/ai-in-2027",
+          "url": "https://www.nature.com/articles/d41586-026-04069-w",
+          "q": "secondary"
         }
       ]
     }
