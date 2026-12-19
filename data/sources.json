@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:00:04-05:00",
+  "updated": "2026-12-19T06:00:04-05:00",
   "note": "Per-sweep source log. Each research run (8×/day, every 3h ET) appends the sources it consulted, organized newest-first as week > day > sweep slot. Sweeps older than 30 days are moved to data/sources-archive/YYYY-MM.json by scripts/merge.py.",
   "sweeps": [
     {
@@ -19256,6 +19256,67 @@
         {
           "u": "polymarket.com/best-model-2026",
           "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+          "q": "secondary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "routine": "6AM",
+      "sources": [
+        {
+          "u": "polymarket.com (gamma API)",
+          "url": "https://gamma-api.polymarket.com/events?slug=next-grok-model-4pt8-released-by",
+          "q": "primary"
+        },
+        {
+          "u": "polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+          "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+          "q": "primary"
+        },
+        {
+          "u": "cnbc.com/microsoft-post-quantum",
+          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+          "q": "secondary"
+        },
+        {
+          "u": "cnbc.com/nvidia-ai-cloud-compliance",
+          "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com/cyber-attacks",
+          "url": "https://axios.com/2026/12/18/cyber-attacks-incident-response-wait-times",
+          "q": "secondary"
+        },
+        {
+          "u": "axios.com/macro-forecast",
+          "url": "https://www.axios.com/2026/12/18/macro-forecast-ai-policy-rates-gdp",
+          "q": "secondary"
+        },
+        {
+          "u": "aienews.org digest",
+          "url": "https://aienews.org/digest/2026-12-19/",
+          "q": "blog"
+        },
+        {
+          "u": "aiuniversejournal.org",
+          "url": "https://aiuniversejournal.org/issues/2026-12-19/",
+          "q": "blog"
+        },
+        {
+          "u": "worldattention.com briefing",
+          "url": "https://worldattention.com/daily-briefing/2026-12-19",
+          "q": "blog"
+        },
+        {
+          "u": "gcn.com Anthropic pretraining delay",
+          "url": "https://gcn.com/anthropic-delays-next-claude-model/23710/",
+          "q": "secondary"
+        },
+        {
+          "u": "geeky-gadgets.com Haru-122B",
+          "url": "https://www.geeky-gadgets.com/higurashi-haru-122b-4b-comparison/",
           "q": "secondary"
         }
       ]
